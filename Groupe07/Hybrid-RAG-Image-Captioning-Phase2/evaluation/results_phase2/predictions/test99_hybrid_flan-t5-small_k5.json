@@ -1,0 +1,3495 @@
+{
+  "885": {
+    "image_id": 885,
+    "image_name": "000000000885.jpg",
+    "generated_caption": "A woman standing on a tennis court holding a racquet.",
+    "references": [
+      "a male tennis player in white shorts is playing tennis",
+      "This woman has just returned a volley in tennis",
+      "A man holding a tennis racket playing tennis.",
+      "The man balances on one leg after serving a tennis ball.",
+      "Someone playing in a tennis tournament with a crowd looking on."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "tennis racket"
+    ],
+    "retrieved_image_ids": [
+      6749,
+      12795,
+      49893,
+      2575,
+      481920
+    ],
+    "confidence": 0.0027,
+    "entropy": 1.1922,
+    "latency_ms": {
+      "clip": 406.46,
+      "yolo": 652.59,
+      "retrieval": 54.43,
+      "generation": 1533.11,
+      "total": 2698.56
+    }
+  },
+  "1000": {
+    "image_id": 1000,
+    "image_name": "000000001000.jpg",
+    "generated_caption": "A woman and two boys on a fence with tennis rackets.",
+    "references": [
+      "The people are posing for a group photo.",
+      "a large family poses for picture on tennis court",
+      "A group of young children standing next to each other.",
+      "A group of people that are standing near a tennis net.",
+      "A group of kids posing for a picture on a tennis court."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "tennis racket"
+    ],
+    "retrieved_image_ids": [
+      485387,
+      52109,
+      280990,
+      501420,
+      141668
+    ],
+    "confidence": 0.2553,
+    "entropy": 0.8454,
+    "latency_ms": {
+      "clip": 250.81,
+      "yolo": 219.04,
+      "retrieval": 26.22,
+      "generation": 1372.51,
+      "total": 1907.18
+    }
+  },
+  "1761": {
+    "image_id": 1761,
+    "image_name": "000000001761.jpg",
+    "generated_caption": "A large passenger jet sitting on top of an airport tarmac.",
+    "references": [
+      "Two planes flying in the sky over a bridge.",
+      "A sky photo to jumbo jet airplanes over a bridge.",
+      "Two planes fly over a bridge in Sydney, Australia, with the Sydney Opera House in the background.",
+      "two jets are flying over a bridge and some water",
+      "Two airplanes flying in the sky above a black bridge."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "airplane"
+    ],
+    "retrieved_image_ids": [
+      460125,
+      94608,
+      77550,
+      350073,
+      451863
+    ],
+    "confidence": 0.5676,
+    "entropy": 1.3446,
+    "latency_ms": {
+      "clip": 258.32,
+      "yolo": 222.56,
+      "retrieval": 16.65,
+      "generation": 1033.1,
+      "total": 1539.9
+    }
+  },
+  "2261": {
+    "image_id": 2261,
+    "image_name": "000000002261.jpg",
+    "generated_caption": "A woman in the water with a buoyant board stands on a court.",
+    "references": [
+      "A man on a blue raft attempting to catch a ride on a large wave.",
+      "The boy is looking back at a wave in the ocean.",
+      "A young man is body surfing and paddling in the water.",
+      "A man in a black shirt plays on an ocean wave.",
+      "A boy riding a boogie board in the ocean waves."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person"
+    ],
+    "retrieved_image_ids": [
+      327234,
+      325080,
+      194456,
+      215664,
+      112409
+    ],
+    "confidence": 0.0,
+    "entropy": 1.0936,
+    "latency_ms": {
+      "clip": 258.34,
+      "yolo": 158.08,
+      "retrieval": 21.03,
+      "generation": 1139.24,
+      "total": 1587.82
+    }
+  },
+  "3255": {
+    "image_id": 3255,
+    "image_name": "000000003255.jpg",
+    "generated_caption": "Two people on skis in snow next to a mountain.",
+    "references": [
+      "a group of people riding skis on a snowy surface",
+      "A group of skiers have left a trail through the snow on the mountain.",
+      "The paths of some snowboarders carved in a mountain slope.",
+      "Skiers look at the snow that they skied down.",
+      "A group of people stand at the bottom of a snowy hill."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person"
+    ],
+    "retrieved_image_ids": [
+      120632,
+      343282,
+      340108,
+      548835,
+      325080
+    ],
+    "confidence": 0.1387,
+    "entropy": 1.0252,
+    "latency_ms": {
+      "clip": 275.34,
+      "yolo": 198.55,
+      "retrieval": 22.55,
+      "generation": 1000.79,
+      "total": 1505.78
+    }
+  },
+  "4395": {
+    "image_id": 4395,
+    "image_name": "000000004395.jpg",
+    "generated_caption": "A man with a suit stands in front of a brightly lit drapes - a woman showing off a red men's tie topped with",
+    "references": [
+      "A man in a shirt and tie motioning with his hand.",
+      "A young man wearing a white shirt and tie.",
+      "Man in a dress shirt and tie looks in front of him.",
+      "A man in a suit poses for the camera.",
+      "A man in a suit and tie holding up a hand."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "tie",
+      "person"
+    ],
+    "retrieved_image_ids": [
+      554630,
+      154835,
+      215561,
+      417481,
+      203024
+    ],
+    "confidence": 0.5151,
+    "entropy": 1.0715,
+    "latency_ms": {
+      "clip": 263.96,
+      "yolo": 132.49,
+      "retrieval": 26.39,
+      "generation": 2165.59,
+      "total": 2595.3
+    }
+  },
+  "5193": {
+    "image_id": 5193,
+    "image_name": "000000005193.jpg",
+    "generated_caption": "Someones finger on their cell phone with a bottle and mp3 player on the cell phone screen",
+    "references": [
+      "Man and boys holding two surfboards getting picture taken.",
+      "A group of people in room with surfboards.",
+      "Boys posing for a picture beside two surf boards.",
+      "A group of people pose for a picture while a man holds two surfboards.",
+      "a group of people who are posing for a picture"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "bottle",
+      "kite",
+      "cell phone"
+    ],
+    "retrieved_image_ids": [
+      463474,
+      265737,
+      94817,
+      525318,
+      75971
+    ],
+    "confidence": 0.2965,
+    "entropy": 0.6756,
+    "latency_ms": {
+      "clip": 276.45,
+      "yolo": 130.1,
+      "retrieval": 36.78,
+      "generation": 1366.18,
+      "total": 1817.5
+    }
+  },
+  "6012": {
+    "image_id": 6012,
+    "image_name": "000000006012.jpg",
+    "generated_caption": "A CRATE OF PEACHES AND BIG GREEN APPLES.",
+    "references": [
+      "There are bananas around another piece of fruit.",
+      "a yellow and red apple and some bananas",
+      "An apple sits in between a bunch of bananas",
+      "A bunch of bananas with an apple sitting in the middle.",
+      "Six bananas and a red fruit make an artistic sight paired with a blue background."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "banana",
+      "orange",
+      "apple"
+    ],
+    "retrieved_image_ids": [
+      497855,
+      260418,
+      2902,
+      207738,
+      550298
+    ],
+    "confidence": 0.8481,
+    "entropy": 0.812,
+    "latency_ms": {
+      "clip": 266.44,
+      "yolo": 366.73,
+      "retrieval": 27.28,
+      "generation": 1304.42,
+      "total": 1994.31
+    }
+  },
+  "6213": {
+    "image_id": 6213,
+    "image_name": "000000006213.jpg",
+    "generated_caption": "A bathroom with a toilet, sink and tub is shown through the doorway.",
+    "references": [
+      "A shower curtain sits open in an empty and clean bathroom.",
+      "a bathroom view of a tub and sink wit mirrors",
+      "Nice and neat clean bathroom with shower in the corner.",
+      "A bathroom has two sinks, a bathtub, and a shower.",
+      "The bathroom had a tub with two sinks and a separate shower."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [],
+    "retrieved_image_ids": [
+      190440,
+      376970,
+      318222,
+      30518,
+      472445
+    ],
+    "confidence": 0.7592,
+    "entropy": 1.123,
+    "latency_ms": {
+      "clip": 362.5,
+      "yolo": 202.58,
+      "retrieval": 6.12,
+      "generation": 1294.27,
+      "total": 1899.93
+    }
+  },
+  "6771": {
+    "image_id": 6771,
+    "image_name": "000000006771.jpg",
+    "generated_caption": "A woman in a purple victorian dress, hat, and a mask carries an umbrella.",
+    "references": [
+      "A woman dressed up in a costume talking on a cell phone.",
+      "A woman in a costume speaks on a cellphone.",
+      "A women in costume who is talking on a cell phone.",
+      "A woman on a cell phone with a group of people.",
+      "The woman wearing a costume among others is using a cell phone."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person"
+    ],
+    "retrieved_image_ids": [
+      254199,
+      325080,
+      27417,
+      215664,
+      314844
+    ],
+    "confidence": 0.0001,
+    "entropy": 0.9962,
+    "latency_ms": {
+      "clip": 275.43,
+      "yolo": 163.94,
+      "retrieval": 27.8,
+      "generation": 2020.97,
+      "total": 2497.29
+    }
+  },
+  "7278": {
+    "image_id": 7278,
+    "image_name": "000000007278.jpg",
+    "generated_caption": "A bird flying above a person surfing in the ocean.",
+    "references": [
+      "there is a male surfer that is riding in the wave",
+      "a man on a surf board rides a wave",
+      "A man in a wet suit riding a wave on a surf board.",
+      "A man that is on a surfboard in the water.",
+      "A surfer in the ocean on the crest of a wave."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person"
+    ],
+    "retrieved_image_ids": [
+      229133,
+      325080,
+      49688,
+      215664,
+      356224
+    ],
+    "confidence": 0.752,
+    "entropy": 1.161,
+    "latency_ms": {
+      "clip": 467.33,
+      "yolo": 408.73,
+      "retrieval": 22.45,
+      "generation": 1180.11,
+      "total": 2092.39
+    }
+  },
+  "7281": {
+    "image_id": 7281,
+    "image_name": "000000007281.jpg",
+    "generated_caption": "A group of horses are seen grazing on the other side of the water.",
+    "references": [
+      "Two men smile as they ride horses on the beach.",
+      "two guys horseback riding and playing on the beach.",
+      "Two men are riding horses along the beach.",
+      "Two people on horseback are posing while the horses gallop on a beach shore.",
+      "Two people on horses on a beach readying for a picture"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "horse"
+    ],
+    "retrieved_image_ids": [
+      572543,
+      410373,
+      305363,
+      170173,
+      66338
+    ],
+    "confidence": 0.0003,
+    "entropy": 1.8778,
+    "latency_ms": {
+      "clip": 273.81,
+      "yolo": 139.91,
+      "retrieval": 23.36,
+      "generation": 1315.13,
+      "total": 1778.16
+    }
+  },
+  "7386": {
+    "image_id": 7386,
+    "image_name": "000000007386.jpg",
+    "generated_caption": "A black motorcycle parked next to a lush green field.",
+    "references": [
+      "a small motor bike outside of the garage",
+      "A tricycle sits outside of a garage.",
+      "A motorcycle parked in front of an open garage.",
+      "a home made three wheeled trike sitting in a driveway",
+      "A motorcycle frame that has been made in to a tricycle."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "motorcycle"
+    ],
+    "retrieved_image_ids": [
+      292087,
+      205679,
+      320838,
+      282624,
+      44240
+    ],
+    "confidence": 0.4366,
+    "entropy": 1.0683,
+    "latency_ms": {
+      "clip": 422.78,
+      "yolo": 193.22,
+      "retrieval": 19.73,
+      "generation": 1117.65,
+      "total": 1764.72
+    }
+  },
+  "8021": {
+    "image_id": 8021,
+    "image_name": "000000008021.jpg",
+    "generated_caption": "A man wearing a bow tie posing for a photo.",
+    "references": [
+      "A presenter projected on a large screen at a conference.",
+      "People watching an on screen presentation of a gentleman in a suit.",
+      "People watch a man delivering a lecture on a screen.",
+      "a large screen showing a person wearing a suit",
+      "An audience is looking at an film of a man taking that is projected onto a wall."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "tie"
+    ],
+    "retrieved_image_ids": [
+      196853,
+      345979,
+      330808,
+      412586,
+      402588
+    ],
+    "confidence": 0.7393,
+    "entropy": 1.0331,
+    "latency_ms": {
+      "clip": 388.64,
+      "yolo": 175.02,
+      "retrieval": 25.85,
+      "generation": 1227.36,
+      "total": 1830.12
+    }
+  },
+  "8532": {
+    "image_id": 8532,
+    "image_name": "000000008532.jpg",
+    "generated_caption": "A man in a suit and sunglasses takes a selfie.",
+    "references": [
+      "A man that has glasses and a hat.",
+      "Stylish man looking into camera with blurred background",
+      "A man wearing a cat and sunglasses with a red neck tie.",
+      "a man in a blue shirt and red tie",
+      "A man with a plaid hat, tie, dress shirt and glasses on."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "tie"
+    ],
+    "retrieved_image_ids": [
+      180696,
+      554630,
+      345979,
+      237942,
+      222984
+    ],
+    "confidence": 0.2145,
+    "entropy": 1.6833,
+    "latency_ms": {
+      "clip": 184.02,
+      "yolo": 197.19,
+      "retrieval": 31.89,
+      "generation": 1438.07,
+      "total": 1922.19
+    }
+  },
+  "9590": {
+    "image_id": 9590,
+    "image_name": "000000009590.jpg",
+    "generated_caption": "A man and woman preparing food in a kitchen with television in background.",
+    "references": [
+      "A group of people sitting around a wooden table.",
+      "A group of guys are sitting at a table eating and laughing.",
+      "A group of men are sitting around a table.",
+      "A group of young males sitting around eating a meal.",
+      "A group of men sipping drinks and talking at a table."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "bottle",
+      "cup",
+      "bowl",
+      "clock",
+      "dining table"
+    ],
+    "retrieved_image_ids": [
+      578369,
+      281679,
+      407482,
+      63231,
+      484273
+    ],
+    "confidence": 0.1595,
+    "entropy": 0.8533,
+    "latency_ms": {
+      "clip": 284.27,
+      "yolo": 160.88,
+      "retrieval": 42.81,
+      "generation": 1053.56,
+      "total": 1550.69
+    }
+  },
+  "10583": {
+    "image_id": 10583,
+    "image_name": "000000010583.jpg",
+    "generated_caption": "A grilled sandwich including vegetables is arranged on a long plate.",
+    "references": [
+      "a plate of meat topped with potatoes veggies and gravy",
+      "A white plate with a pile of food on it.",
+      "A large pile of food on a plate with knife.",
+      "A white plate sitting on a table filled with food.",
+      "Plate of food with gravy on mesh table with knife"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "dining table",
+      "cup",
+      "pizza"
+    ],
+    "retrieved_image_ids": [
+      353808,
+      448897,
+      524352,
+      535455,
+      378098
+    ],
+    "confidence": 0.096,
+    "entropy": 1.0219,
+    "latency_ms": {
+      "clip": 217.03,
+      "yolo": 297.43,
+      "retrieval": 36.59,
+      "generation": 1370.46,
+      "total": 1963.34
+    }
+  },
+  "11122": {
+    "image_id": 11122,
+    "image_name": "000000011122.jpg",
+    "generated_caption": "A red stop sign hanging from a yellow traffic light.",
+    "references": [
+      "A red stop sign behind a chain link fence.",
+      "A stop sign behind a green chain link fence.",
+      "A gated grassy noel has a shorted stop sign stuck in part of the land.",
+      "The stop sign is behind the fence instead of on the street.",
+      "a stop sign is in grass behind a fence"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "stop sign"
+    ],
+    "retrieved_image_ids": [
+      59218,
+      6091,
+      28982,
+      65612,
+      208244
+    ],
+    "confidence": 0.7494,
+    "entropy": 1.0856,
+    "latency_ms": {
+      "clip": 259.24,
+      "yolo": 163.38,
+      "retrieval": 21.03,
+      "generation": 1327.47,
+      "total": 1842.27
+    }
+  },
+  "11813": {
+    "image_id": 11813,
+    "image_name": "000000011813.jpg",
+    "generated_caption": "A refrigerator that has been fitted with a tap and a thermometer.",
+    "references": [
+      "A camera sits on a tripod connected to a laptop.",
+      "A camera with a computer is set up on a tripod",
+      "A camera and tripod is shown with a laptop.",
+      "a tripod sitting next to  a laptop",
+      "Camera equipment is set up in a room with vending machines in the background."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "refrigerator",
+      "chair"
+    ],
+    "retrieved_image_ids": [
+      290719,
+      451033,
+      84073,
+      174247,
+      237655
+    ],
+    "confidence": 0.0697,
+    "entropy": 1.675,
+    "latency_ms": {
+      "clip": 378.6,
+      "yolo": 196.01,
+      "retrieval": 20.17,
+      "generation": 1193.63,
+      "total": 1793.53
+    }
+  },
+  "12062": {
+    "image_id": 12062,
+    "image_name": "000000012062.jpg",
+    "generated_caption": "A group of sheep grazing on a lush green field.",
+    "references": [
+      "A large white sheep standing next to other sheep.",
+      "A sheep in a cage looking at sheep fur.",
+      "A lamb standing up in a couch full of wool.",
+      "A sheep inspects a big pile of shaved sheep wool.",
+      "A freshly shorn sheep standing near a pile of wool."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "sheep"
+    ],
+    "retrieved_image_ids": [
+      29712,
+      455960,
+      188831,
+      501346,
+      491453
+    ],
+    "confidence": 0.0018,
+    "entropy": 1.185,
+    "latency_ms": {
+      "clip": 212.97,
+      "yolo": 119.19,
+      "retrieval": 15.64,
+      "generation": 779.25,
+      "total": 1136.43
+    }
+  },
+  "12748": {
+    "image_id": 12748,
+    "image_name": "000000012748.jpg",
+    "generated_caption": "A couple of horses standing on a grass covered field.",
+    "references": [
+      "A man and child next to a horse.",
+      "a little boy touching the nose of a brown horse",
+      "A man holding a baby whose petting a horse.",
+      "a man letting his baby pet a horse",
+      "man holding a baby and petting a horse"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "horse",
+      "person"
+    ],
+    "retrieved_image_ids": [
+      63516,
+      305363,
+      328289,
+      26521,
+      543469
+    ],
+    "confidence": 0.0095,
+    "entropy": 1.4334,
+    "latency_ms": {
+      "clip": 279.27,
+      "yolo": 202.16,
+      "retrieval": 21.89,
+      "generation": 750.81,
+      "total": 1265.02
+    }
+  },
+  "13201": {
+    "image_id": 13201,
+    "image_name": "000000013201.jpg",
+    "generated_caption": "A young man performing a stunt on his skateboard.",
+    "references": [
+      "A young man with long hair, wearing all black, doing stunts on a skateboard.",
+      "The skate boarder is doing a jumping trick.",
+      "A skateboarder careening off concrete in a park",
+      "A man is grinding a ramp on a skateboard",
+      "A man is airborne on a skateboard pointing to the sky behind him."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "skateboard"
+    ],
+    "retrieved_image_ids": [
+      301207,
+      67252,
+      463474,
+      346399,
+      19918
+    ],
+    "confidence": 0.7265,
+    "entropy": 1.3302,
+    "latency_ms": {
+      "clip": 233.82,
+      "yolo": 162.34,
+      "retrieval": 25.17,
+      "generation": 1740.34,
+      "total": 2340.29
+    }
+  },
+  "13291": {
+    "image_id": 13291,
+    "image_name": "000000013291.jpg",
+    "generated_caption": "A woman holding a blue frisbee over the top of her head.",
+    "references": [
+      "A group of people hold up Frisbees for the camera.",
+      "A group of people holding frisbees on a field.",
+      "A group of people in a field smile holding frisbees.",
+      "Several people posing in a field while holding frisbees.",
+      "A group of people playing with Frisbee's on the grass."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "frisbee"
+    ],
+    "retrieved_image_ids": [
+      19594,
+      125390,
+      114352,
+      174657,
+      55317
+    ],
+    "confidence": 0.11,
+    "entropy": 0.9146,
+    "latency_ms": {
+      "clip": 241.63,
+      "yolo": 142.5,
+      "retrieval": 25.14,
+      "generation": 1529.46,
+      "total": 1944.98
+    }
+  },
+  "13597": {
+    "image_id": 13597,
+    "image_name": "000000013597.jpg",
+    "generated_caption": "A plate holding a slice of chocolate cake, napkin, and fork.",
+    "references": [
+      "A piece of chocolate cake on a plate.",
+      "a yellow and white plate with a piece of chocolate cake",
+      "a piece of a chocolate cake on a plate",
+      "A piece of chocolate pie sitting on top of a plate.",
+      "A slice of chocolate cake is on a small plate."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "cake",
+      "dining table"
+    ],
+    "retrieved_image_ids": [
+      15155,
+      519182,
+      487687,
+      58732,
+      314497
+    ],
+    "confidence": 0.0007,
+    "entropy": 0.9611,
+    "latency_ms": {
+      "clip": 297.4,
+      "yolo": 191.34,
+      "retrieval": 32.37,
+      "generation": 1746.34,
+      "total": 2276.27
+    }
+  },
+  "13774": {
+    "image_id": 13774,
+    "image_name": "000000013774.jpg",
+    "generated_caption": "A single skier is the only person for miles of flat snow.",
+    "references": [
+      "A person standing in shore of beach with a frisbee in the sky.",
+      "A man stands ankle-deep in the ocean at sunset.",
+      "a person is standing in some water is flying a kite",
+      "A man standing on top of a river next to the sun and a flying kite.",
+      "A man standing at the beach shoreline and watching the sunset."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person"
+    ],
+    "retrieved_image_ids": [
+      545335,
+      325080,
+      133369,
+      215664,
+      8314
+    ],
+    "confidence": 0.2889,
+    "entropy": 0.937,
+    "latency_ms": {
+      "clip": 332.87,
+      "yolo": 170.08,
+      "retrieval": 22.22,
+      "generation": 1826.82,
+      "total": 2360.62
+    }
+  },
+  "15272": {
+    "image_id": 15272,
+    "image_name": "000000015272.jpg",
+    "generated_caption": "A large passenger jet flying over the top of a forest.",
+    "references": [
+      "A red light is a wonderful contrast to the pink leaves on trees",
+      "A stoplight that has turned red on a road lined with trees that are in bloom.",
+      "A traffic light in front of trees with white blossoms.",
+      "a beautiful red bud tree full of flowers under a stop light",
+      "A traffic light hanging in front of blossoming trees."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "traffic light"
+    ],
+    "retrieved_image_ids": [
+      300929,
+      212501,
+      353551,
+      80739,
+      29755
+    ],
+    "confidence": 0.0088,
+    "entropy": 1.9096,
+    "latency_ms": {
+      "clip": 278.23,
+      "yolo": 226.79,
+      "retrieval": 31.59,
+      "generation": 1651.1,
+      "total": 2199.01
+    }
+  },
+  "15497": {
+    "image_id": 15497,
+    "image_name": "000000015497.jpg",
+    "generated_caption": "A cat laying on a desk next to a computer mouse.",
+    "references": [
+      "A cat laying on top of a couch next to a computer mouse.",
+      "A cat playing with an old computer mouse.",
+      "A cat is sitting while holding a computer mouse.",
+      "A cat is playing with a computer mouse.",
+      "A cat and a computer mouse on the ground."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "mouse",
+      "cat"
+    ],
+    "retrieved_image_ids": [
+      278309,
+      94087,
+      274537,
+      36484,
+      432212
+    ],
+    "confidence": 0.4542,
+    "entropy": 0.9387,
+    "latency_ms": {
+      "clip": 322.44,
+      "yolo": 215.76,
+      "retrieval": 28.65,
+      "generation": 1549.22,
+      "total": 2126.53
+    }
+  },
+  "15660": {
+    "image_id": 15660,
+    "image_name": "000000015660.jpg",
+    "generated_caption": "A man riding a kiteboard on top of the ocean.",
+    "references": [
+      "there is a man on a surf board in the ocean",
+      "Several para-gliders can be seen in the blue sky.",
+      "a man out in the water next to his surfboard watching some kites",
+      "A man para glides in the water while others do so nearby.",
+      "A windsurfer watches people kite surfing at the beach"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "kite",
+      "person",
+      "boat"
+    ],
+    "retrieved_image_ids": [
+      253006,
+      309573,
+      394359,
+      558608,
+      408331
+    ],
+    "confidence": 0.0003,
+    "entropy": 1.6767,
+    "latency_ms": {
+      "clip": 326.09,
+      "yolo": 289.83,
+      "retrieval": 39.81,
+      "generation": 1594.72,
+      "total": 2256.38
+    }
+  },
+  "15746": {
+    "image_id": 15746,
+    "image_name": "000000015746.jpg",
+    "generated_caption": "The yellow fire hydrant is next to the bushes.",
+    "references": [
+      "A fire hydrant is standing amid some grass.",
+      "A red and black fire hydrant is positioned in front of a dwelling.",
+      "A fire hydrant in front of a house with overgrown grass",
+      "A picture of a fire hydrant in the grass.",
+      "The fire hydrant in the green grass is red."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "fire hydrant"
+    ],
+    "retrieved_image_ids": [
+      52005,
+      134951,
+      505546,
+      7772,
+      256037
+    ],
+    "confidence": 0.0032,
+    "entropy": 1.6102,
+    "latency_ms": {
+      "clip": 291.7,
+      "yolo": 250.02,
+      "retrieval": 30.69,
+      "generation": 1514.94,
+      "total": 2097.14
+    }
+  },
+  "16010": {
+    "image_id": 16010,
+    "image_name": "000000016010.jpg",
+    "generated_caption": "A herd of wild animals grazing on a lush green field.",
+    "references": [
+      "An outdoor area with many animals inluding a zebra and a rhinoceros.",
+      "Some Zebras and cattle are standing together, some eating.",
+      "A bunch of zebras playing on a grassy field.",
+      "African animals placidly grazing in a park enclosure.",
+      "two zebras grazing while a hippo looks at them and some oxen in the background"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "zebra",
+      "bird"
+    ],
+    "retrieved_image_ids": [
+      292271,
+      328121,
+      542173,
+      576944,
+      443278
+    ],
+    "confidence": 0.8418,
+    "entropy": 0.6839,
+    "latency_ms": {
+      "clip": 343.76,
+      "yolo": 170.31,
+      "retrieval": 22.75,
+      "generation": 1993.51,
+      "total": 2541.39
+    }
+  },
+  "16439": {
+    "image_id": 16439,
+    "image_name": "000000016439.jpg",
+    "generated_caption": "There is a black computer and a white computer sitting side by side.",
+    "references": [
+      "A small desk with lamp, phone, and laptop on it.",
+      "A lap top computer is open and on and is sitting on a desk next to a glass of liquid and a lamp.",
+      "An open laptop computer sitting on a desk next to a lamp.",
+      "A computer sits at a hotel desk, and the lamp is on.",
+      "A laptop computer is open on a wooden desk."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "laptop",
+      "wine glass",
+      "book",
+      "keyboard"
+    ],
+    "retrieved_image_ids": [
+      155177,
+      195542,
+      383250,
+      536575,
+      433605
+    ],
+    "confidence": 0.0281,
+    "entropy": 1.2778,
+    "latency_ms": {
+      "clip": 399.81,
+      "yolo": 159.59,
+      "retrieval": 34.16,
+      "generation": 1485.95,
+      "total": 2088.69
+    }
+  },
+  "16502": {
+    "image_id": 16502,
+    "image_name": "000000016502.jpg",
+    "generated_caption": "A herd of sheep grazing on a lush green field.",
+    "references": [
+      "A sheep standing on top of a rock.",
+      "Goat standing on top of rock pile with grass growing on it",
+      "A sheep is standing on top of a large rock.",
+      "The sheep is standing all alone on the rock.",
+      "A mountain goat stands on top of a rock on a hill."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "sheep"
+    ],
+    "retrieved_image_ids": [
+      518834,
+      501346,
+      437302,
+      481981,
+      455960
+    ],
+    "confidence": 0.8493,
+    "entropy": 0.7172,
+    "latency_ms": {
+      "clip": 264.97,
+      "yolo": 169.36,
+      "retrieval": 20.2,
+      "generation": 1174.43,
+      "total": 1633.84
+    }
+  },
+  "16598": {
+    "image_id": 16598,
+    "image_name": "000000016598.jpg",
+    "generated_caption": "A man in a tie and dress shirt taking a picture with a cell phone",
+    "references": [
+      "A girl with blue hair is taking a self portrait.",
+      "a girl with her cell phone tie and blue hair",
+      "a woman with blue hair holding her phone up",
+      "A woman with blue hair is taking a selfie.",
+      "A woman who dyed her hair blue wearing all blue."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "cell phone"
+    ],
+    "retrieved_image_ids": [
+      383211,
+      183970,
+      55731,
+      66586,
+      41710
+    ],
+    "confidence": 0.696,
+    "entropy": 0.7492,
+    "latency_ms": {
+      "clip": 268.63,
+      "yolo": 175.99,
+      "retrieval": 30.58,
+      "generation": 1226.64,
+      "total": 1712.87
+    }
+  },
+  "17029": {
+    "image_id": 17029,
+    "image_name": "000000017029.jpg",
+    "generated_caption": "A panting dog sitting down in the shade with a Frisbee",
+    "references": [
+      "a dog jumping to catch a frisbee in a yard",
+      "A dog jumping to catch a red frisbee in a garden",
+      "The dog is catching the Frisbee in mid air in the yard.",
+      "A dog catches a frisbee outside in the grass.",
+      "A dog leaping to catch a red frisbee."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "dog",
+      "frisbee",
+      "car"
+    ],
+    "retrieved_image_ids": [
+      455506,
+      286932,
+      305690,
+      407809,
+      27617
+    ],
+    "confidence": 0.0027,
+    "entropy": 1.4555,
+    "latency_ms": {
+      "clip": 265.48,
+      "yolo": 202.65,
+      "retrieval": 26.42,
+      "generation": 1436.59,
+      "total": 1944.46
+    }
+  },
+  "17031": {
+    "image_id": 17031,
+    "image_name": "000000017031.jpg",
+    "generated_caption": "A giraffe eating food that someone is giving it.",
+    "references": [
+      "A very cute giraffe making a funny face.",
+      "A giraffe's head looking at the camera and making a face.",
+      "A portrait of a giraffe eating in a zoo.",
+      "a giraffe is making a funny face at the camera",
+      "A giraffe is coming up close to people"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "giraffe",
+      "person"
+    ],
+    "retrieved_image_ids": [
+      248476,
+      368686,
+      16193,
+      412857,
+      8936
+    ],
+    "confidence": 0.0002,
+    "entropy": 1.02,
+    "latency_ms": {
+      "clip": 257.24,
+      "yolo": 156.88,
+      "retrieval": 23.81,
+      "generation": 1031.81,
+      "total": 1474.99
+    }
+  },
+  "17627": {
+    "image_id": 17627,
+    "image_name": "000000017627.jpg",
+    "generated_caption": "A red traffic light stopping traffic in street - A city at night with no people just a few vehicles.",
+    "references": [
+      "Several cars are parked in front of a building.",
+      "A green car has parked on the curb in a parking lot",
+      "Small parking lot of cars in front of a stone building.",
+      "Cars are parked on the the street in front of the building.",
+      "Cars are parked on the street near an old building."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "car",
+      "person",
+      "traffic light"
+    ],
+    "retrieved_image_ids": [
+      368348,
+      516444,
+      435764,
+      399275,
+      336873
+    ],
+    "confidence": 0.3203,
+    "entropy": 1.1503,
+    "latency_ms": {
+      "clip": 254.83,
+      "yolo": 162.2,
+      "retrieval": 33.28,
+      "generation": 1709.05,
+      "total": 2169.65
+    }
+  },
+  "18833": {
+    "image_id": 18833,
+    "image_name": "000000018833.jpg",
+    "generated_caption": "A cat laying on a bed next to a remote control.",
+    "references": [
+      "A cat sleeping with its head resting on a sneaker.",
+      "A cat that is laying with its head upon a sneaker.",
+      "A cat sleeping on the ground using a shoe as a pillow.",
+      "a cat is laying on a white shoe",
+      "A nat naps with his head on a sneaker."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "cat",
+      "remote"
+    ],
+    "retrieved_image_ids": [
+      467295,
+      74825,
+      314188,
+      495607,
+      150691
+    ],
+    "confidence": 0.0284,
+    "entropy": 2.1478,
+    "latency_ms": {
+      "clip": 271.16,
+      "yolo": 159.63,
+      "retrieval": 22.91,
+      "generation": 1081.5,
+      "total": 1542.62
+    }
+  },
+  "19221": {
+    "image_id": 19221,
+    "image_name": "000000019221.jpg",
+    "generated_caption": "A wok filled with broccoli, chicken and oil.",
+    "references": [
+      "A raw piece of broccoli with something growing from it.",
+      "A person holding a piece of broccoli with an insect on it.",
+      "A worm sits on top of a piece of broccoli.",
+      "Two fingers holding a  small piece of broccoli",
+      "A view of a piece of broccoli with a person holding it."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "broccoli"
+    ],
+    "retrieved_image_ids": [
+      28728,
+      547297,
+      463305,
+      452846,
+      59573
+    ],
+    "confidence": 0.7566,
+    "entropy": 0.8923,
+    "latency_ms": {
+      "clip": 300.22,
+      "yolo": 243.39,
+      "retrieval": 21.24,
+      "generation": 1323.03,
+      "total": 1897.05
+    }
+  },
+  "19432": {
+    "image_id": 19432,
+    "image_name": "000000019432.jpg",
+    "generated_caption": "A tennis player swinging a racket to hit a ball and a tennis racquet.",
+    "references": [
+      "a man playing tennis going for a low ball",
+      "A tennis player with a racket hitting the ball",
+      "He's almost got this tennis ball at the end of his racket.",
+      "A man with a racquet standing on a tennis court.",
+      "A man playing tennis on a blue tennis court"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "sports ball",
+      "tennis racket",
+      "chair"
+    ],
+    "retrieved_image_ids": [
+      75234,
+      251395,
+      325885,
+      245002,
+      185925
+    ],
+    "confidence": 0.0143,
+    "entropy": 1.6738,
+    "latency_ms": {
+      "clip": 279.73,
+      "yolo": 290.82,
+      "retrieval": 53.9,
+      "generation": 1927.41,
+      "total": 2561.86
+    }
+  },
+  "19786": {
+    "image_id": 19786,
+    "image_name": "000000019786.jpg",
+    "generated_caption": "A man with a racket stands on a court.",
+    "references": [
+      "One person standing and another bending over in the foreground.",
+      "Two people with Wii remote controllers near a sofa.",
+      "Group of people sending around photography equipment and a living room.",
+      "A man laughs while looking towards the floor.",
+      "some people are standing around in a room"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person"
+    ],
+    "retrieved_image_ids": [
+      380484,
+      325080,
+      355594,
+      215664,
+      356238
+    ],
+    "confidence": 0.6408,
+    "entropy": 1.0554,
+    "latency_ms": {
+      "clip": 276.66,
+      "yolo": 205.1,
+      "retrieval": 19.68,
+      "generation": 1166.86,
+      "total": 1673.19
+    }
+  },
+  "19924": {
+    "image_id": 19924,
+    "image_name": "000000019924.jpg",
+    "generated_caption": "A boy with a bow tie sticks his tongue out for the camera.",
+    "references": [
+      "A woman with a hat, tie and striped halter smoking a long cigarette.",
+      "a lady that is smoking something and has a large hat",
+      "a woman with a tie smoking a cigarette with a big smile",
+      "A women dressed in a hat and tie poses for a picture.",
+      "A black and white photo of a woman smoking a cigarette."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "tie"
+    ],
+    "retrieved_image_ids": [
+      110604,
+      407279,
+      118736,
+      430791,
+      160414
+    ],
+    "confidence": 0.8151,
+    "entropy": 0.8276,
+    "latency_ms": {
+      "clip": 307.94,
+      "yolo": 333.47,
+      "retrieval": 26.27,
+      "generation": 1805.07,
+      "total": 2478.26
+    }
+  },
+  "20107": {
+    "image_id": 20107,
+    "image_name": "000000020107.jpg",
+    "generated_caption": "A fire hydrant with a chain dangling from it's side.",
+    "references": [
+      "The fire hydrant has some writing on its side.",
+      "A rusty and old looking fire hydrant sits on the concrete in front of a mural.",
+      "An old rusted fire hydrant is on the ground near a painted wall.",
+      "A rusted fire hydrant sits off to the side",
+      "A rusty old fire hydrant on the ground."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "fire hydrant"
+    ],
+    "retrieved_image_ids": [
+      134951,
+      52005,
+      256037,
+      277722,
+      166463
+    ],
+    "confidence": 0.163,
+    "entropy": 1.2944,
+    "latency_ms": {
+      "clip": 288.87,
+      "yolo": 171.4,
+      "retrieval": 20.63,
+      "generation": 2632.08,
+      "total": 3118.4
+    }
+  },
+  "21839": {
+    "image_id": 21839,
+    "image_name": "000000021839.jpg",
+    "generated_caption": "The bike is coming down the street with his lights on - Single black car stopped at a red light.",
+    "references": [
+      "a person walking across the street with a traffic light above",
+      "A person that is walking on the street.",
+      "The pedestrian crosses the lit city street at nightitme.",
+      "A person crossing a street next to a crosswalk.",
+      "A person crosses a street under a streetlight at dusk."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "traffic light",
+      "car"
+    ],
+    "retrieved_image_ids": [
+      28675,
+      253416,
+      345786,
+      113333,
+      304044
+    ],
+    "confidence": 0.7818,
+    "entropy": 0.956,
+    "latency_ms": {
+      "clip": 429.22,
+      "yolo": 335.94,
+      "retrieval": 37.68,
+      "generation": 5235.37,
+      "total": 6052.51
+    }
+  },
+  "21879": {
+    "image_id": 21879,
+    "image_name": "000000021879.jpg",
+    "generated_caption": "A pretty lady riding a surfboard while wearing a tight wetsuit.",
+    "references": [
+      "there are many surfers that are in the water",
+      "Young girl on surfboard riding wave with young boys nearby looking on.",
+      "The girl is balancing with one leg on the surfboard.",
+      "A young girl is surfing and just about to wipe out.",
+      "Several people are surfing or swimming at the ocean."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "surfboard"
+    ],
+    "retrieved_image_ids": [
+      366274,
+      372443,
+      28194,
+      279716,
+      361692
+    ],
+    "confidence": 0.8183,
+    "entropy": 0.7085,
+    "latency_ms": {
+      "clip": 679.69,
+      "yolo": 2149.05,
+      "retrieval": 38.59,
+      "generation": 5403.63,
+      "total": 8283.59
+    }
+  },
+  "21903": {
+    "image_id": 21903,
+    "image_name": "000000021903.jpg",
+    "generated_caption": "A woman in a striped dress feeding an elephant.",
+    "references": [
+      "A man is leaning over a fence offering food to an elephant/",
+      "A man reaching out to an elephants trunk near a gate.",
+      "a man is feeding an elephant over a fence",
+      "a man handing an elephant a stick in an enclosure at a zoo",
+      "A man reaches out to give the elephant something."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "elephant",
+      "person"
+    ],
+    "retrieved_image_ids": [
+      95257,
+      456679,
+      374107,
+      487139,
+      378396
+    ],
+    "confidence": 0.7903,
+    "entropy": 0.9406,
+    "latency_ms": {
+      "clip": 730.61,
+      "yolo": 392.01,
+      "retrieval": 35.15,
+      "generation": 2925.59,
+      "total": 4093.89
+    }
+  },
+  "22192": {
+    "image_id": 22192,
+    "image_name": "000000022192.jpg",
+    "generated_caption": "A brown dog laying on a red blanket on bed.",
+    "references": [
+      "A dog is sitting on an unmade bed with pillows.",
+      "A dog sitting in a pile of bedding and other stuff.",
+      "A dog sits on top of a mess of items.",
+      "A dog sitting on a bed covered with clothing, blankets and other items.",
+      "A pit bull dog on a messy bed."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "dog",
+      "book",
+      "bed"
+    ],
+    "retrieved_image_ids": [
+      336353,
+      561062,
+      373540,
+      581097,
+      426418
+    ],
+    "confidence": 0.064,
+    "entropy": 1.292,
+    "latency_ms": {
+      "clip": 615.29,
+      "yolo": 303.44,
+      "retrieval": 35.03,
+      "generation": 1493.83,
+      "total": 2458.58
+    }
+  },
+  "22371": {
+    "image_id": 22371,
+    "image_name": "000000022371.jpg",
+    "generated_caption": "A man in a dress shirt and tie wearing glasses is frowning",
+    "references": [
+      "a man sitting at a desk in front of a laptop computer",
+      "A man contemplating something at a desk with a laptop.",
+      "A man in thought sitting in front of a laptop with a pen in his hand.",
+      "A man in shirt and tie at desk with laptop.",
+      "A man that is sitting at a desk with a pen and laptop."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "laptop",
+      "tie"
+    ],
+    "retrieved_image_ids": [
+      215561,
+      146561,
+      174247,
+      509528,
+      160994
+    ],
+    "confidence": 0.5343,
+    "entropy": 1.2885,
+    "latency_ms": {
+      "clip": 379.17,
+      "yolo": 201.9,
+      "retrieval": 38.61,
+      "generation": 1437.99,
+      "total": 2061.04
+    }
+  },
+  "23937": {
+    "image_id": 23937,
+    "image_name": "000000023937.jpg",
+    "generated_caption": "A herd of sheep grazing on a lush green field.",
+    "references": [
+      "a small sheep is laying in a field",
+      "A white animal is in the short grass by a tree.",
+      "A grassy field with several cows laying down.",
+      "Several cows sitting out in the grass of a green pasture.",
+      "A young cow is resting in a grass field next to a tree."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "sheep"
+    ],
+    "retrieved_image_ids": [
+      501346,
+      321705,
+      91136,
+      29712,
+      188831
+    ],
+    "confidence": 0.017,
+    "entropy": 0.611,
+    "latency_ms": {
+      "clip": 462.65,
+      "yolo": 192.98,
+      "retrieval": 35.13,
+      "generation": 1693.78,
+      "total": 2395.76
+    }
+  },
+  "25057": {
+    "image_id": 25057,
+    "image_name": "000000025057.jpg",
+    "generated_caption": "A woman throwing a frisbee on a field.",
+    "references": [
+      "A man without a shirt in a park holding a beer and a frisbee.",
+      "A man throwing a frisbee while holding a beer",
+      "a man holding a drink with a frizbee in front of him",
+      "Man throwing frisbee in a green park with trees",
+      "A man without shirt on is throwing a frisbee."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "frisbee",
+      "person"
+    ],
+    "retrieved_image_ids": [
+      389273,
+      353036,
+      153717,
+      16879,
+      125390
+    ],
+    "confidence": 0.6717,
+    "entropy": 1.057,
+    "latency_ms": {
+      "clip": 357.46,
+      "yolo": 170.4,
+      "retrieval": 31.06,
+      "generation": 1253.61,
+      "total": 1825.8
+    }
+  },
+  "25393": {
+    "image_id": 25393,
+    "image_name": "000000025393.jpg",
+    "generated_caption": "A man in a white shirt and tie giving a symbol with his hands.",
+    "references": [
+      "a couple of men in ties are outside",
+      "Two men wearing ties cross the street at night.",
+      "Two formally dressed guys are crossing the street.",
+      "Two men walking through a crosswalk at night.",
+      "Two men standing on the street wearing a suit and tie"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "tie",
+      "car"
+    ],
+    "retrieved_image_ids": [
+      161246,
+      196853,
+      422995,
+      203024,
+      334648
+    ],
+    "confidence": 0.0531,
+    "entropy": 1.5695,
+    "latency_ms": {
+      "clip": 275.71,
+      "yolo": 217.43,
+      "retrieval": 28.63,
+      "generation": 1829.97,
+      "total": 2362.38
+    }
+  },
+  "27186": {
+    "image_id": 27186,
+    "image_name": "000000027186.jpg",
+    "generated_caption": "An adorable little girl holding a green leafy object in her right hand.",
+    "references": [
+      "A little girl playing with an interactive gaming unit.",
+      "The little girl is intently playing the video game.",
+      "a small girl plays a game of wii",
+      "A little girl standing in front of a couch holding a remote.",
+      "A little, young girl playing the wii in the living room."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "couch"
+    ],
+    "retrieved_image_ids": [
+      323483,
+      579466,
+      78194,
+      357975,
+      392445
+    ],
+    "confidence": 0.0027,
+    "entropy": 0.8577,
+    "latency_ms": {
+      "clip": 651.24,
+      "yolo": 313.23,
+      "retrieval": 29.87,
+      "generation": 2209.24,
+      "total": 3223.76
+    }
+  },
+  "28452": {
+    "image_id": 28452,
+    "image_name": "000000028452.jpg",
+    "generated_caption": "A man standing in front of an open refrigerator filled with food.",
+    "references": [
+      "An open refrigerator door on a kitchen floor.",
+      "A fridge has some eggs and a bottle in it.",
+      "The refrigerator has a drink and a carton of eggs in it.",
+      "A few objects are sitting in an empty appliance.",
+      "a very big  fridge with nothing inside it"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "refrigerator",
+      "bottle"
+    ],
+    "retrieved_image_ids": [
+      430677,
+      182050,
+      294346,
+      42427,
+      397645
+    ],
+    "confidence": 0.037,
+    "entropy": 1.2827,
+    "latency_ms": {
+      "clip": 712.82,
+      "yolo": 257.71,
+      "retrieval": 26.5,
+      "generation": 2054.89,
+      "total": 3062.48
+    }
+  },
+  "29393": {
+    "image_id": 29393,
+    "image_name": "000000029393.jpg",
+    "generated_caption": "A German Shepard sitting on a purple striped pillow.",
+    "references": [
+      "A large brown dog standing on the side of a white wood fence.",
+      "A dog standing on a bench with an orange tree in back.",
+      "A dog standing on a ledge in front of a lemon tree.",
+      "a brown and white dog a fence and a tree",
+      "A brown dog standing on a wooden bench near a lemon tree."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "dog"
+    ],
+    "retrieved_image_ids": [
+      461098,
+      534252,
+      336353,
+      395402,
+      498641
+    ],
+    "confidence": 0.7453,
+    "entropy": 1.0574,
+    "latency_ms": {
+      "clip": 869.41,
+      "yolo": 442.23,
+      "retrieval": 26.11,
+      "generation": 2892.87,
+      "total": 4247.68
+    }
+  },
+  "31248": {
+    "image_id": 31248,
+    "image_name": "000000031248.jpg",
+    "generated_caption": "A small living room with chairs and a foot stool is a meeting room with lots of seats to sit in.",
+    "references": [
+      "Living room with white chairs and couches, fireplace and books on bookshelves.",
+      "A room with furniture and a fire place.",
+      "A living room has a couch, a chair, and a fireplace.",
+      "a living room with a fire place a chair and lamps",
+      "A living room is shown with a seating and lamps."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "potted plant",
+      "chair",
+      "couch",
+      "book"
+    ],
+    "retrieved_image_ids": [
+      223671,
+      91374,
+      342707,
+      335304,
+      76657
+    ],
+    "confidence": 0.204,
+    "entropy": 1.1754,
+    "latency_ms": {
+      "clip": 995.1,
+      "yolo": 398.94,
+      "retrieval": 51.61,
+      "generation": 2835.2,
+      "total": 4288.3
+    }
+  },
+  "31620": {
+    "image_id": 31620,
+    "image_name": "000000031620.jpg",
+    "generated_caption": "A bride and a groom cut into a wedding cake together.",
+    "references": [
+      "A bride and groom cutting their wedding cake.",
+      "A newlywed couple cutting a piece of wedding cake",
+      "a newly married couple cutting their wedding cake",
+      "A bride and groom about to cut into their cake",
+      "A woman in a white dress and a man in gray stand near a cake on a white table under a white canopy."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "chair",
+      "dining table"
+    ],
+    "retrieved_image_ids": [
+      466456,
+      470909,
+      469203,
+      298483,
+      558234
+    ],
+    "confidence": 0.8601,
+    "entropy": 0.6262,
+    "latency_ms": {
+      "clip": 583.89,
+      "yolo": 347.7,
+      "retrieval": 45.52,
+      "generation": 2076.08,
+      "total": 3065.76
+    }
+  },
+  "31749": {
+    "image_id": 31749,
+    "image_name": "000000031749.jpg",
+    "generated_caption": "A person holding an old pocket watch in hand",
+    "references": [
+      "A demonic looking chucky like doll standing next to a white clock.",
+      "A painting of a doll sitting down and a clock close by.",
+      "A disturbing doll sits next to a clock in a mirrored image.",
+      "A red headed doll sitting next to a clock.",
+      "A mirror image of a red haired doll clock."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "clock"
+    ],
+    "retrieved_image_ids": [
+      421533,
+      390365,
+      7504,
+      246880,
+      251249
+    ],
+    "confidence": 0.0001,
+    "entropy": 1.8318,
+    "latency_ms": {
+      "clip": 534.36,
+      "yolo": 493.25,
+      "retrieval": 120.39,
+      "generation": 1968.68,
+      "total": 3131.26
+    }
+  },
+  "32811": {
+    "image_id": 32811,
+    "image_name": "000000032811.jpg",
+    "generated_caption": "A small boat is sitting in the middle of blue waters.",
+    "references": [
+      "A bird resting outside of a boat window.",
+      "A bird sits by a window on the water.",
+      "a bird is outside of a window on a boat",
+      "A bird sitting on the window sill of a boat floating on a lake.",
+      "A bird is hanging onto the ledge outside the window."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "bird",
+      "tv"
+    ],
+    "retrieved_image_ids": [
+      516289,
+      278394,
+      97705,
+      518866,
+      422044
+    ],
+    "confidence": 0.0002,
+    "entropy": 1.3269,
+    "latency_ms": {
+      "clip": 593.23,
+      "yolo": 278.08,
+      "retrieval": 33.5,
+      "generation": 1803.91,
+      "total": 2714.74
+    }
+  },
+  "32901": {
+    "image_id": 32901,
+    "image_name": "000000032901.jpg",
+    "generated_caption": "Two men standing next to each other in front of a table full of alcohol.",
+    "references": [
+      "four men are posing for a picture at an event",
+      "Four men are standing together behind a group of red chairs.",
+      "A group of older man standing next to each other.",
+      "Four gentleman posing for a picture at a cocktail party.",
+      "A group of four older men posing for a photo."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "tie",
+      "chair",
+      "bottle",
+      "wine glass"
+    ],
+    "retrieved_image_ids": [
+      170962,
+      88252,
+      475664,
+      377730,
+      13148
+    ],
+    "confidence": 0.0014,
+    "entropy": 1.0503,
+    "latency_ms": {
+      "clip": 663.23,
+      "yolo": 452.48,
+      "retrieval": 49.97,
+      "generation": 2387.47,
+      "total": 3568.31
+    }
+  },
+  "34417": {
+    "image_id": 34417,
+    "image_name": "000000034417.jpg",
+    "generated_caption": "A box filled with six donuts of assorted flavors.",
+    "references": [
+      "People working behind glass in a doughnut making factory.",
+      "View through window of donut being made in kitchen assembly line.",
+      "A picture of a factory making doughnuts full of joy.",
+      "an image of a conveyer belt with donuts",
+      "Donuts traveling down an assembly line in a factory while people work behind it."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "donut"
+    ],
+    "retrieved_image_ids": [
+      131276,
+      254292,
+      394334,
+      298252,
+      341246
+    ],
+    "confidence": 0.8044,
+    "entropy": 0.6143,
+    "latency_ms": {
+      "clip": 639.69,
+      "yolo": 329.15,
+      "retrieval": 27.33,
+      "generation": 2647.78,
+      "total": 3652.86
+    }
+  },
+  "34452": {
+    "image_id": 34452,
+    "image_name": "000000034452.jpg",
+    "generated_caption": "A little girl tossing a blue frisbee standing on a lush green field.",
+    "references": [
+      "A man bending over in the woods with a frisbee in each hand.",
+      "A man standing in a wooden area with a frisbee in his hand.",
+      "Man standing in wooded area playing with flying discs.",
+      "a person with a frisbe near many trees",
+      "The man in the green hat and shirt is holding two Frisbees."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "frisbee"
+    ],
+    "retrieved_image_ids": [
+      153717,
+      8909,
+      415153,
+      125390,
+      259665
+    ],
+    "confidence": 0.5433,
+    "entropy": 0.7371,
+    "latency_ms": {
+      "clip": 514.43,
+      "yolo": 2820.06,
+      "retrieval": 113.82,
+      "generation": 7232.88,
+      "total": 10692.06
+    }
+  },
+  "34760": {
+    "image_id": 34760,
+    "image_name": "000000034760.jpg",
+    "generated_caption": "A bathroom with a stand-up shower, toilet and sink.",
+    "references": [
+      "A small and near bathroom that's inside someone's house.",
+      "Cleaning products are on the counter of the bathroom.",
+      "a bathroom with a long counter that has cleaning products on it",
+      "A bathroom with a shower, toilet, and sink.",
+      "A full view of a bathroom with sink and toilet in the back."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "sink",
+      "toilet",
+      "bottle"
+    ],
+    "retrieved_image_ids": [
+      251229,
+      490567,
+      412090,
+      124300,
+      45181
+    ],
+    "confidence": 0.7437,
+    "entropy": 1.1305,
+    "latency_ms": {
+      "clip": 233.38,
+      "yolo": 142.39,
+      "retrieval": 24.85,
+      "generation": 3304.29,
+      "total": 3858.7
+    }
+  },
+  "34873": {
+    "image_id": 34873,
+    "image_name": "000000034873.jpg",
+    "generated_caption": "There is a large book shelf in this living room - A white stove top oven sitting inside of a kitchen.",
+    "references": [
+      "A kitchen with a counter and a table with chairs.",
+      "A large dining room features wooden cabinets and a marble counter top.",
+      "a black counter a sink and a table and two chairs",
+      "A kitchen island has a farmhouse sink on it.",
+      "A sink in a peninsula in a kitchen."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "chair",
+      "dining table",
+      "tv"
+    ],
+    "retrieved_image_ids": [
+      330112,
+      493197,
+      439143,
+      426133,
+      143331
+    ],
+    "confidence": 0.5365,
+    "entropy": 0.9584,
+    "latency_ms": {
+      "clip": 184.41,
+      "yolo": 101.37,
+      "retrieval": 29.79,
+      "generation": 1497.71,
+      "total": 2087.71
+    }
+  },
+  "35279": {
+    "image_id": 35279,
+    "image_name": "000000035279.jpg",
+    "generated_caption": "A laptop is sitting on the couch next to the table.",
+    "references": [
+      "there is a tennis racket and a laptop on the floor",
+      "unable to see this image in this particular hit",
+      "A man laying his head down next to electronics, a butterfly, and a book.",
+      "A man is laying by a racket, laptop, cell phone, and other objects.",
+      "a man lies on the floor next to some gadgets"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "laptop",
+      "person",
+      "bottle",
+      "book",
+      "tennis racket",
+      "backpack",
+      "cell phone",
+      "cup"
+    ],
+    "retrieved_image_ids": [
+      429514,
+      446088,
+      82947,
+      186734,
+      432258
+    ],
+    "confidence": 0.3168,
+    "entropy": 1.6037,
+    "latency_ms": {
+      "clip": 150.91,
+      "yolo": 90.94,
+      "retrieval": 46.52,
+      "generation": 654.86,
+      "total": 1577.72
+    }
+  },
+  "35770": {
+    "image_id": 35770,
+    "image_name": "000000035770.jpg",
+    "generated_caption": "An empty bathroom with a sink and toilet underneath a hand drying towel.",
+    "references": [
+      "a couple of pans you would use to pee in",
+      "There is a sink and a black and white toilet",
+      "There are sinks and black and white designs in the bathroom.",
+      "A store with a variety of toilets of different colors and designs.",
+      "a bathroom with three toilets and a big sink"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "bowl",
+      "toilet",
+      "sink"
+    ],
+    "retrieved_image_ids": [
+      360541,
+      236294,
+      490567,
+      181519,
+      103352
+    ],
+    "confidence": 0.212,
+    "entropy": 1.3436,
+    "latency_ms": {
+      "clip": 178.26,
+      "yolo": 92.39,
+      "retrieval": 22.19,
+      "generation": 1138.64,
+      "total": 1844.06
+    }
+  },
+  "36936": {
+    "image_id": 36936,
+    "image_name": "000000036936.jpg",
+    "generated_caption": "A little girl standing in front of a TV holding a Nintendo Wii controller.",
+    "references": [
+      "Two people play video games while sitting on a couch.",
+      "A man and woman playing a wii game.",
+      "A man and woman sitting on a sofa watching tv.",
+      "A man and woman sitting on a couch playing a video game.",
+      "A couple sits on a couch while playing wii."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "tv",
+      "person",
+      "cup",
+      "dining table",
+      "couch",
+      "handbag"
+    ],
+    "retrieved_image_ids": [
+      274665,
+      410800,
+      456412,
+      434976,
+      429038
+    ],
+    "confidence": 0.7118,
+    "entropy": 1.0392,
+    "latency_ms": {
+      "clip": 148.18,
+      "yolo": 138.35,
+      "retrieval": 38.82,
+      "generation": 5357.34,
+      "total": 5984.88
+    }
+  },
+  "38118": {
+    "image_id": 38118,
+    "image_name": "000000038118.jpg",
+    "generated_caption": "A man snowboarding down a snowpacked mountain side.",
+    "references": [
+      "A man on his skis on a snowy slope.",
+      "I am unable to see the image above.",
+      "The man is skiing down the snowy hill.",
+      "Alpine skier in red coat on snow covered ski slope.",
+      "a man that is skiing down a snowy hill"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person"
+    ],
+    "retrieved_image_ids": [
+      8314,
+      325080,
+      96702,
+      215664,
+      480630
+    ],
+    "confidence": 0.0,
+    "entropy": 1.572,
+    "latency_ms": {
+      "clip": 318.47,
+      "yolo": 174.07,
+      "retrieval": 23.8,
+      "generation": 1026.6,
+      "total": 1550.91
+    }
+  },
+  "38210": {
+    "image_id": 38210,
+    "image_name": "000000038210.jpg",
+    "generated_caption": "A couple of men racing up the side of a snow covered slope.",
+    "references": [
+      "a skier is prepared to go down a mountain.",
+      "A man skiing in the snow with large pine trees.",
+      "A man in a racing bib in his skis and a beanie.",
+      "a man on skis goes through the snow",
+      "A man on skis riding through a snowy trail."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "skis"
+    ],
+    "retrieved_image_ids": [
+      61494,
+      439621,
+      513123,
+      22624,
+      25005
+    ],
+    "confidence": 0.2694,
+    "entropy": 1.2103,
+    "latency_ms": {
+      "clip": 322.13,
+      "yolo": 195.02,
+      "retrieval": 27.6,
+      "generation": 1278.41,
+      "total": 1832.67
+    }
+  },
+  "38678": {
+    "image_id": 38678,
+    "image_name": "000000038678.jpg",
+    "generated_caption": "A woman eating a plate of food at a table.",
+    "references": [
+      "A woman in striped shirt holding a plate with a bagel on it.",
+      "Woman in maroon shirt holding up a bagel.",
+      "a close up of a person holding a doughnut",
+      "A woman seated across the table shows off her bagel with cream cheese.",
+      "A woman sitting on a train is showing off a bagel."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "cup",
+      "dining table",
+      "donut"
+    ],
+    "retrieved_image_ids": [
+      131361,
+      232612,
+      254032,
+      66650,
+      439633
+    ],
+    "confidence": 0.0137,
+    "entropy": 0.7473,
+    "latency_ms": {
+      "clip": 309.55,
+      "yolo": 201.13,
+      "retrieval": 38.05,
+      "generation": 1126.48,
+      "total": 1684.91
+    }
+  },
+  "39405": {
+    "image_id": 39405,
+    "image_name": "000000039405.jpg",
+    "generated_caption": "A man on a court with a tennis racket.",
+    "references": [
+      "Spectators watching as competitors play a double tennis game.",
+      "A member of a tennis doubles team just returned a volley.",
+      "Tennis players in a court playing couples tennis.",
+      "A tennis player serving the ball during a doubles tennis game.",
+      "A tennis match of doubles is taking place in a full stadium"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "sports ball",
+      "tennis racket",
+      "chair",
+      "backpack"
+    ],
+    "retrieved_image_ids": [
+      431,
+      163331,
+      75234,
+      245002,
+      171737
+    ],
+    "confidence": 0.8006,
+    "entropy": 1.294,
+    "latency_ms": {
+      "clip": 302.49,
+      "yolo": 187.37,
+      "retrieval": 51.8,
+      "generation": 2648.33,
+      "total": 3198.45
+    }
+  },
+  "39477": {
+    "image_id": 39477,
+    "image_name": "000000039477.jpg",
+    "generated_caption": "A living room with a large picture window features a flat screen television set, red dog bed, chair, coffee table and couch.",
+    "references": [
+      "Someones living room with a sewing machine and plants.",
+      "A cozy living room with small potted plants and a flat screen.",
+      "Room with sofa, sewing machine, and potted plants.",
+      "A beach towel covers a TV across from plants on the wall and in front of the window.",
+      "A small room with a futon couch, a sewing machine on a table, and a flatscreen TV."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "tv",
+      "couch",
+      "potted plant"
+    ],
+    "retrieved_image_ids": [
+      383549,
+      235581,
+      430101,
+      278344,
+      532747
+    ],
+    "confidence": 0.8384,
+    "entropy": 0.6839,
+    "latency_ms": {
+      "clip": 305.6,
+      "yolo": 174.08,
+      "retrieval": 30.38,
+      "generation": 2020.23,
+      "total": 2540.4
+    }
+  },
+  "39785": {
+    "image_id": 39785,
+    "image_name": "000000039785.jpg",
+    "generated_caption": "A man holding a surfboard next to a wave filled body of water.",
+    "references": [
+      "A person is surfing in a wave pool.",
+      "A woman in black wetsuit surfing on wave river.",
+      "A surfer is surfing in a wave simulator.",
+      "There is a man surfing on some waves.",
+      "A surfer is riding a wave on a narrow waterway."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "surfboard"
+    ],
+    "retrieved_image_ids": [
+      455633,
+      562850,
+      19955,
+      44167,
+      7535
+    ],
+    "confidence": 0.6914,
+    "entropy": 0.8937,
+    "latency_ms": {
+      "clip": 321.29,
+      "yolo": 188.35,
+      "retrieval": 24.01,
+      "generation": 1343.2,
+      "total": 1882.9
+    }
+  },
+  "40083": {
+    "image_id": 40083,
+    "image_name": "000000040083.jpg",
+    "generated_caption": "A woman with arms wide open standing in a room filed with open umbrella.",
+    "references": [
+      "A couple of people sitting under an umbrella.",
+      "Two men sitting underneath an umbrella on a sidewalk.",
+      "a vintage photo of some people sitting under an umbrella",
+      "two men sitting under an umbrella on the sidewalk",
+      "A couple of people under a large umbrella."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "car",
+      "chair",
+      "bicycle",
+      "umbrella"
+    ],
+    "retrieved_image_ids": [
+      131976,
+      170540,
+      413291,
+      578596,
+      142261
+    ],
+    "confidence": 0.7867,
+    "entropy": 1.0829,
+    "latency_ms": {
+      "clip": 303.54,
+      "yolo": 172.47,
+      "retrieval": 35.87,
+      "generation": 1278.8,
+      "total": 1795.63
+    }
+  },
+  "41633": {
+    "image_id": 41633,
+    "image_name": "000000041633.jpg",
+    "generated_caption": "An orange truck in a parking lock next to a red sports car.",
+    "references": [
+      "A burgundy low-rider show-quality, hot rod Chevy truck.",
+      "An old model red Chevrolet truck is on the pavement.",
+      "A classic red truck is parked in the lot.",
+      "A very bright and shinny refurbished red truck.",
+      "A vintage red truck parked in a parking lot under a blue sky."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "truck",
+      "car"
+    ],
+    "retrieved_image_ids": [
+      514139,
+      228618,
+      341503,
+      126687,
+      263479
+    ],
+    "confidence": 0.0008,
+    "entropy": 1.028,
+    "latency_ms": {
+      "clip": 286.49,
+      "yolo": 174.85,
+      "retrieval": 22.69,
+      "generation": 1267.04,
+      "total": 1759.27
+    }
+  },
+  "42102": {
+    "image_id": 42102,
+    "image_name": "000000042102.jpg",
+    "generated_caption": "A man with a suit stands in front of a brightly lit drapes - a woman standing talking on a cell phone - two young boys in",
+    "references": [
+      "A young man is dressed in a school skirt outfit.",
+      "The man in the picture is wearing a stylish kilt.",
+      "A young man that is wearing a nice suite coat with a skirt and a purse.",
+      "a man dressed as a woman stands on a red carpet",
+      "A man wearing a skirt and stockings like a woman."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "tie",
+      "handbag"
+    ],
+    "retrieved_image_ids": [
+      154835,
+      206235,
+      371824,
+      554630,
+      530635
+    ],
+    "confidence": 0.0975,
+    "entropy": 0.8288,
+    "latency_ms": {
+      "clip": 306.32,
+      "yolo": 182.51,
+      "retrieval": 27.36,
+      "generation": 2338.06,
+      "total": 2858.95
+    }
+  },
+  "42563": {
+    "image_id": 42563,
+    "image_name": "000000042563.jpg",
+    "generated_caption": "A person waiting at a train station for their train to arrive.",
+    "references": [
+      "Railway car on snow covered tracks approaching urban area.",
+      "A train riding on a snow covered track near trees.",
+      "A yellow bus travels through a snowy, tree lined street.",
+      "A metro style train speeding down the tracks between evergreen trees.",
+      "A train traveling along a forest through the snow."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "train"
+    ],
+    "retrieved_image_ids": [
+      255741,
+      206587,
+      39556,
+      422869,
+      24980
+    ],
+    "confidence": 0.0011,
+    "entropy": 1.0028,
+    "latency_ms": {
+      "clip": 299.19,
+      "yolo": 241.66,
+      "retrieval": 17.28,
+      "generation": 1080.65,
+      "total": 1649.32
+    }
+  },
+  "43816": {
+    "image_id": 43816,
+    "image_name": "000000043816.jpg",
+    "generated_caption": "The umpire, catcher and hitter are on a baseball field.",
+    "references": [
+      "A batter getting ready to hit his pitch.",
+      "a man swings a baseball bat at a ball",
+      "A baseball player at the plate hitting a baseball.",
+      "A baseball player holding a bat as a ball approaches.",
+      "Batter takes a swing at the incoming ball during the baseball game"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "baseball glove",
+      "sports ball",
+      "baseball bat"
+    ],
+    "retrieved_image_ids": [
+      246412,
+      534391,
+      485689,
+      238709,
+      516795
+    ],
+    "confidence": 0.0726,
+    "entropy": 0.5378,
+    "latency_ms": {
+      "clip": 297.66,
+      "yolo": 190.04,
+      "retrieval": 44.03,
+      "generation": 1867.38,
+      "total": 2406.92
+    }
+  },
+  "44195": {
+    "image_id": 44195,
+    "image_name": "000000044195.jpg",
+    "generated_caption": "A group of people skiing around a snow covered ski slope.",
+    "references": [
+      "A woman with a snowboard with a man standing next to her on a ski slope.",
+      "Two people standing atop a snowy hill with snow boards in hand ready to head down the slope",
+      "Two people are standing in the snow with a snow board.",
+      "a person holding skis on a snowy surface",
+      "A couple of people standing on top of  a snow covered slope."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person"
+    ],
+    "retrieved_image_ids": [
+      120632,
+      8314,
+      325080,
+      188417,
+      215664
+    ],
+    "confidence": 0.0,
+    "entropy": 0.8619,
+    "latency_ms": {
+      "clip": 307.36,
+      "yolo": 197.77,
+      "retrieval": 20.09,
+      "generation": 1102.35,
+      "total": 1635.61
+    }
+  },
+  "45090": {
+    "image_id": 45090,
+    "image_name": "000000045090.jpg",
+    "generated_caption": "A man with a racket stands on a court.",
+    "references": [
+      "A couple of men in the water on surfboards.",
+      "People on a wave using a surf board in the ocean.",
+      "People riding the high waves on their surfboards.",
+      "Two surfers riding the waves in the ocean.",
+      "Two surfers riding the waves in the ocean."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person"
+    ],
+    "retrieved_image_ids": [
+      81374,
+      325080,
+      509415,
+      215664,
+      130757
+    ],
+    "confidence": 0.7701,
+    "entropy": 1.4313,
+    "latency_ms": {
+      "clip": 300.9,
+      "yolo": 143.12,
+      "retrieval": 20.3,
+      "generation": 1814.63,
+      "total": 2284.25
+    }
+  },
+  "46378": {
+    "image_id": 46378,
+    "image_name": "000000046378.jpg",
+    "generated_caption": "A couple of birds hanging off the side of a green tree.",
+    "references": [
+      "A cat eating a bird it has caught.",
+      "A white cat caught a bird outside on a patio.",
+      "Grey house cat devours a song bird on a door step",
+      "A long haired cat eating a dead bird.",
+      "A cat eating a dead bird on the ground."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "cat",
+      "bird"
+    ],
+    "retrieved_image_ids": [
+      478586,
+      126751,
+      279341,
+      258789,
+      575
+    ],
+    "confidence": 0.0,
+    "entropy": 1.0979,
+    "latency_ms": {
+      "clip": 300.89,
+      "yolo": 157.56,
+      "retrieval": 23.88,
+      "generation": 1130.59,
+      "total": 1619.62
+    }
+  },
+  "46463": {
+    "image_id": 46463,
+    "image_name": "000000046463.jpg",
+    "generated_caption": "A flat bread sandwich filled with cheese, tomato and green gel.",
+    "references": [
+      "A hand holding a sandwich above a plate.",
+      "The sandwich is ready to be eaten.",
+      "A sandwich appears to have a mouth like creation.",
+      "A person holding a sandwich, about to eat it.",
+      "A sandwich with cheese, lettuce and a tomato."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "sandwich"
+    ],
+    "retrieved_image_ids": [
+      172420,
+      157911,
+      69047,
+      296410,
+      120836
+    ],
+    "confidence": 0.0005,
+    "entropy": 1.1996,
+    "latency_ms": {
+      "clip": 298.94,
+      "yolo": 209.14,
+      "retrieval": 17.75,
+      "generation": 1292.28,
+      "total": 1823.87
+    }
+  },
+  "47112": {
+    "image_id": 47112,
+    "image_name": "000000047112.jpg",
+    "generated_caption": "A large pizza placed on top of a table next to a wineglass.",
+    "references": [
+      "A dining table has a large pizza and wine glasses.",
+      "A close up image of a half onion and mushroom pizza.",
+      "A pizza sitting on a plate in front of a glass of wine.",
+      "A pizza served on a white plate next to empty wine glass and beer.",
+      "A large pizza on a white plate sitting on a blue table."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "pizza",
+      "wine glass",
+      "person",
+      "bowl",
+      "dining table",
+      "chair"
+    ],
+    "retrieved_image_ids": [
+      527064,
+      201844,
+      241369,
+      507887,
+      42785
+    ],
+    "confidence": 0.0051,
+    "entropy": 1.1486,
+    "latency_ms": {
+      "clip": 267.56,
+      "yolo": 188.28,
+      "retrieval": 49.95,
+      "generation": 1837.92,
+      "total": 2353.16
+    }
+  },
+  "47585": {
+    "image_id": 47585,
+    "image_name": "000000047585.jpg",
+    "generated_caption": "A man in a suit and black shirt stands in the rain with a black umbrella.",
+    "references": [
+      "A man holds an umbrella for a new bride",
+      "A bride and a man wearing a suit holding an umbrella for the bride.",
+      "A man holds the umbrella over the bride",
+      "this is a photo of a man and wife on there wedding day",
+      "A man holding an umbrella under a fat bride."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "tie",
+      "umbrella"
+    ],
+    "retrieved_image_ids": [
+      392684,
+      203024,
+      512902,
+      446868,
+      148955
+    ],
+    "confidence": 0.0014,
+    "entropy": 0.9397,
+    "latency_ms": {
+      "clip": 293.05,
+      "yolo": 197.97,
+      "retrieval": 29.9,
+      "generation": 1383.96,
+      "total": 1914.86
+    }
+  },
+  "47828": {
+    "image_id": 47828,
+    "image_name": "000000047828.jpg",
+    "generated_caption": "A group of men standing next to each other near orange cones.",
+    "references": [
+      "A blue lighted bridge over water at night.",
+      "A large blue lit bridge spanning over a lake.",
+      "A bridge is covered up in bright lights at night.",
+      "People walk by a boat near a lighted bridge",
+      "A bridge in the distance with multiple different colored lights."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "car"
+    ],
+    "retrieved_image_ids": [
+      216695,
+      500900,
+      236739,
+      418042,
+      209935
+    ],
+    "confidence": 0.7156,
+    "entropy": 1.2195,
+    "latency_ms": {
+      "clip": 306.65,
+      "yolo": 213.26,
+      "retrieval": 26.25,
+      "generation": 1176.12,
+      "total": 1728.38
+    }
+  },
+  "48555": {
+    "image_id": 48555,
+    "image_name": "000000048555.jpg",
+    "generated_caption": "A group of horses grazing in an open field with cast skies.",
+    "references": [
+      "A group of people on horses racing together.",
+      "The horses are racing each other along the beach.",
+      "Three people race their horses down a beach.",
+      "A black and white photo of jockeys riding their horses",
+      "Horses with jockeys racing across the coast of some beach."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "horse",
+      "person"
+    ],
+    "retrieved_image_ids": [
+      572543,
+      124609,
+      305363,
+      578439,
+      108452
+    ],
+    "confidence": 0.0176,
+    "entropy": 2.0849,
+    "latency_ms": {
+      "clip": 280.11,
+      "yolo": 190.65,
+      "retrieval": 27.48,
+      "generation": 1147.84,
+      "total": 1653.52
+    }
+  },
+  "48564": {
+    "image_id": 48564,
+    "image_name": "000000048564.jpg",
+    "generated_caption": "A man with a racket stands on a court.",
+    "references": [
+      "A man standing in the snow while talking on a cell phone.",
+      "A young man dressed for skiing talking on a cell phone.",
+      "A young man talks on his cell phone.",
+      "boy on ski slope talking on cell phone.",
+      "A young man with ski goggles talking on a cell phone on a snowy day."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person"
+    ],
+    "retrieved_image_ids": [
+      412059,
+      325080,
+      306811,
+      215664,
+      55512
+    ],
+    "confidence": 0.587,
+    "entropy": 1.1652,
+    "latency_ms": {
+      "clip": 272.69,
+      "yolo": 172.18,
+      "retrieval": 20.97,
+      "generation": 1100.27,
+      "total": 1573.53
+    }
+  },
+  "49269": {
+    "image_id": 49269,
+    "image_name": "000000049269.jpg",
+    "generated_caption": "A couple of horses standing on top of a grass covered field.",
+    "references": [
+      "A horse in a pasture of tall grass observing an energetic dog.",
+      "A horse and a dog positions for a picture outside.",
+      "A brown horse stands over a light colored dog.",
+      "A dog and a horse stand together in a field.",
+      "A horse and a dog stand in a meadow."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "horse",
+      "dog"
+    ],
+    "retrieved_image_ids": [
+      335851,
+      63516,
+      108452,
+      325472,
+      318814
+    ],
+    "confidence": 0.248,
+    "entropy": 1.2851,
+    "latency_ms": {
+      "clip": 297.36,
+      "yolo": 166.64,
+      "retrieval": 22.57,
+      "generation": 1195.75,
+      "total": 1691.17
+    }
+  },
+  "50006": {
+    "image_id": 50006,
+    "image_name": "000000050006.jpg",
+    "generated_caption": "A large body of water filled with boats along the forested shore.",
+    "references": [
+      "Looking out over a bay with many tourist boats moored",
+      "A lot of boats that is parked in the water and one is docking.",
+      "Boats are docked in a lake by a road.",
+      "A row of boats parked next to a shore line.",
+      "Boats are docked near a city with many tall trees."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "boat"
+    ],
+    "retrieved_image_ids": [
+      426915,
+      56145,
+      185915,
+      466070,
+      131918
+    ],
+    "confidence": 0.0016,
+    "entropy": 1.3245,
+    "latency_ms": {
+      "clip": 284.39,
+      "yolo": 199.6,
+      "retrieval": 26.01,
+      "generation": 1181.24,
+      "total": 1700.06
+    }
+  },
+  "50145": {
+    "image_id": 50145,
+    "image_name": "000000050145.jpg",
+    "generated_caption": "A woman walking down a street with a bag on top of her head.",
+    "references": [
+      "A shirtless man walking a bike down a rural street.",
+      "a person walking pulling a bike next to him",
+      "A shirtless man walking down city street with a bike",
+      "This gentleman is shirtless, walking his bicycle down the street of an Asian city.",
+      "Shirtless man pushing his bike on a city street."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "bicycle",
+      "umbrella"
+    ],
+    "retrieved_image_ids": [
+      270172,
+      216150,
+      412491,
+      142261,
+      418816
+    ],
+    "confidence": 0.4729,
+    "entropy": 1.0802,
+    "latency_ms": {
+      "clip": 296.11,
+      "yolo": 186.32,
+      "retrieval": 28.61,
+      "generation": 1310.25,
+      "total": 1825.04
+    }
+  },
+  "50149": {
+    "image_id": 50149,
+    "image_name": "000000050149.jpg",
+    "generated_caption": "A man with bunches of bananas stands next to them.",
+    "references": [
+      "A group of bunches of bananas are shown hanging together.",
+      "Bunches of bananas hanging from a fruit stand display.",
+      "A group of bananas that are hanging from string.",
+      "Bunches of bananas are hanging from a fruit stand.",
+      "Many bunches of bright yellow bananas hanging on display."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "banana",
+      "person"
+    ],
+    "retrieved_image_ids": [
+      179904,
+      158722,
+      305366,
+      362971,
+      58231
+    ],
+    "confidence": 0.8465,
+    "entropy": 1.2973,
+    "latency_ms": {
+      "clip": 290.5,
+      "yolo": 193.67,
+      "retrieval": 24.12,
+      "generation": 1559.79,
+      "total": 2075.12
+    }
+  },
+  "50326": {
+    "image_id": 50326,
+    "image_name": "000000050326.jpg",
+    "generated_caption": "A man standing on top of a beach next to a red umbrella.",
+    "references": [
+      "A man holding a kite on a beach during the day.",
+      "A man on a beach trying to launch a kite.",
+      "a man stands on a beach next to some water",
+      "A man standing at the edge of a beach holding up his hand.",
+      "A man that is standing in the sand."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person"
+    ],
+    "retrieved_image_ids": [
+      3628,
+      325080,
+      499239,
+      215664,
+      315962
+    ],
+    "confidence": 0.0,
+    "entropy": 1.0218,
+    "latency_ms": {
+      "clip": 436.9,
+      "yolo": 189.33,
+      "retrieval": 21.55,
+      "generation": 1231.17,
+      "total": 1883.32
+    }
+  },
+  "50679": {
+    "image_id": 50679,
+    "image_name": "000000050679.jpg",
+    "generated_caption": "A pile of blood oranges sitting on display in a store.",
+    "references": [
+      "A close-up of an orange on the side of the road.",
+      "an orange is on the white line on a street and some cars",
+      "a close up of an orange on a city street",
+      "An orange sitting in the middle of a road",
+      "An orange lying near the white stripe of a highway."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "orange",
+      "car",
+      "truck"
+    ],
+    "retrieved_image_ids": [
+      262113,
+      368196,
+      383726,
+      31000,
+      577447
+    ],
+    "confidence": 0.778,
+    "entropy": 0.9481,
+    "latency_ms": {
+      "clip": 302.21,
+      "yolo": 180.47,
+      "retrieval": 28.51,
+      "generation": 1319.23,
+      "total": 1837.92
+    }
+  },
+  "50828": {
+    "image_id": 50828,
+    "image_name": "000000050828.jpg",
+    "generated_caption": "A large white bed with a wooden head board.",
+    "references": [
+      "Two twin beds with no comforters on them.",
+      "A hotel room bed with white linens, and a white desk beside it.",
+      "A bedroom with two small beds right next to each other.",
+      "A bedroom with two beds placed next to one another with a desk to one side and a small window on the opposite side.",
+      "A white bed in a small hotel room"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "bed",
+      "chair",
+      "suitcase"
+    ],
+    "retrieved_image_ids": [
+      558052,
+      560332,
+      406792,
+      69214,
+      497562
+    ],
+    "confidence": 0.773,
+    "entropy": 1.3228,
+    "latency_ms": {
+      "clip": 291.95,
+      "yolo": 170.02,
+      "retrieval": 28.6,
+      "generation": 1318.89,
+      "total": 1818.68
+    }
+  },
+  "50943": {
+    "image_id": 50943,
+    "image_name": "000000050943.jpg",
+    "generated_caption": "A person riding a surf board at the bottom of a huge wave.",
+    "references": [
+      "A person riding a wave on top of a surfboard.",
+      "Man surfing a wave on a dull day.",
+      "a surfer riding in a stormy looking wave",
+      "This person is riding a big wave on the water.",
+      "A person on a surf board by a big wave."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person"
+    ],
+    "retrieved_image_ids": [
+      563160,
+      325080,
+      427941,
+      215664,
+      371633
+    ],
+    "confidence": 0.0027,
+    "entropy": 1.2214,
+    "latency_ms": {
+      "clip": 465.5,
+      "yolo": 122.25,
+      "retrieval": 20.04,
+      "generation": 1252.6,
+      "total": 1866.4
+    }
+  },
+  "51598": {
+    "image_id": 51598,
+    "image_name": "000000051598.jpg",
+    "generated_caption": "A bathroom with a sink, mirror and bathtub.",
+    "references": [
+      "A black trash bag in a restroom next to a sink.",
+      "a garbage bag in a white lighted bathroom",
+      "The bathroom has a wall sink, medicine cabinet, toothbrush holder, and bare walls.",
+      "A door is open to a white bathroom that has a black garbage back on the floor.",
+      "The bathroom door is open with the light on."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "sink"
+    ],
+    "retrieved_image_ids": [
+      558380,
+      124300,
+      120254,
+      502808,
+      151651
+    ],
+    "confidence": 0.4752,
+    "entropy": 2.1818,
+    "latency_ms": {
+      "clip": 307.26,
+      "yolo": 210.77,
+      "retrieval": 17.14,
+      "generation": 1072.94,
+      "total": 1614.85
+    }
+  },
+  "52412": {
+    "image_id": 52412,
+    "image_name": "000000052412.jpg",
+    "generated_caption": "Several airplanes are parked near each other at an airport.",
+    "references": [
+      "A jetliner wing flying over the top of a parking.",
+      "an air plane wing with a parking lot with cars",
+      "View from an airplane looking looking out over large parking lot.",
+      "A view of several parking lots from an airplane.",
+      "a big parking with a bunch of cars parked in it"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "airplane"
+    ],
+    "retrieved_image_ids": [
+      5557,
+      94608,
+      350073,
+      36850,
+      45954
+    ],
+    "confidence": 0.0007,
+    "entropy": 2.3785,
+    "latency_ms": {
+      "clip": 278.16,
+      "yolo": 158.49,
+      "retrieval": 16.36,
+      "generation": 1045.01,
+      "total": 1507.96
+    }
+  },
+  "52565": {
+    "image_id": 52565,
+    "image_name": "000000052565.jpg",
+    "generated_caption": "A group of cows are grazing together in the grass.",
+    "references": [
+      "a cow stares as it stands next to a body of water",
+      "A cow is standing in sand by some water.",
+      "An adult cow standing alone in the sand.",
+      "A cow standing on the beach by a body of water.",
+      "a cow standing in some sand next to some water"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "cow"
+    ],
+    "retrieved_image_ids": [
+      92192,
+      22223,
+      574049,
+      297465,
+      535089
+    ],
+    "confidence": 0.0759,
+    "entropy": 0.8137,
+    "latency_ms": {
+      "clip": 280.68,
+      "yolo": 171.95,
+      "retrieval": 18.07,
+      "generation": 1287.71,
+      "total": 1765.74
+    }
+  },
+  "53626": {
+    "image_id": 53626,
+    "image_name": "000000053626.jpg",
+    "generated_caption": "A couple of people are skiing in the snow near a hill.",
+    "references": [
+      "A group of people standing on ski's in the snow.",
+      "some people standing next to each other on top of a snowy hill",
+      "A group of men riding skis on top of a snow covered slope.",
+      "A GROUP OF PEOPLE SKIING STOP TO POSE FOR PHOTO",
+      "Four people on skis below a mountain taking a picture."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "skis"
+    ],
+    "retrieved_image_ids": [
+      513123,
+      536933,
+      1580,
+      476569,
+      188417
+    ],
+    "confidence": 0.3768,
+    "entropy": 1.5385,
+    "latency_ms": {
+      "clip": 290.18,
+      "yolo": 202.83,
+      "retrieval": 24.26,
+      "generation": 1260.41,
+      "total": 1786.15
+    }
+  },
+  "54164": {
+    "image_id": 54164,
+    "image_name": "000000054164.jpg",
+    "generated_caption": "A surfer rides a medium sized wave on the beach.",
+    "references": [
+      "a man that is surfing on some water",
+      "a person riding a surf board on a wave",
+      "a guy wearing a wet suit surfing the wave",
+      "a man in a wetsuit riding a wave on a surfboard",
+      "A man that is standing on a motorcycle in the water."
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "surfboard"
+    ],
+    "retrieved_image_ids": [
+      108355,
+      44167,
+      21049,
+      28194,
+      367622
+    ],
+    "confidence": 0.7113,
+    "entropy": 1.1282,
+    "latency_ms": {
+      "clip": 275.44,
+      "yolo": 179.34,
+      "retrieval": 26.44,
+      "generation": 1096.31,
+      "total": 1585.19
+    }
+  },
+  "54593": {
+    "image_id": 54593,
+    "image_name": "000000054593.jpg",
+    "generated_caption": "A young man holding a baseball while wearing a uniform.",
+    "references": [
+      "The action in an organized youth baseball game.",
+      "a young kid with a baseball bat gets ready for the pitch",
+      "some baseball players are playing baseball on a field",
+      "A young man holding a bat on top of a baseball field.",
+      "a kid is swinging a baseball bat at a game"
+    ],
+    "mode": "hybrid",
+    "flan_model": "google/flan-t5-small",
+    "top_k": 5,
+    "detected_objects": [
+      "person",
+      "baseball glove",
+      "car",
+      "chair"
+    ],
+    "retrieved_image_ids": [
+      259755,
+      342403,
+      548418,
+      457387,
+      45554
+    ],
+    "confidence": 0.6237,
+    "entropy": 1.1067,
+    "latency_ms": {
+      "clip": 379.96,
+      "yolo": 210.99,
+      "retrieval": 36.23,
+      "generation": 1562.8,
+      "total": 2201.48
+    }
+  }
+}

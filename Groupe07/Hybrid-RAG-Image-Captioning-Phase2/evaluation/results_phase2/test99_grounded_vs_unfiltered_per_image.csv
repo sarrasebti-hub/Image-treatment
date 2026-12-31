@@ -1,0 +1,199 @@
+image_id,method,generated_caption,confidence,entropy,BLEU-4,METEOR,ROUGE-L,CIDEr,SPICE,BERTScore_F1,object_hallucination,hallucinated_objects,latency_ms
+885,Pure_Hybrid_unfiltered,A woman standing on a tennis court holding a racquet.,0.0027,1.1922,0.0,0.3849,0.3401,0.6949,,,False,,2698.56
+1000,Pure_Hybrid_unfiltered,A woman and two boys on a fence with tennis rackets.,0.2553,0.8454,0.0,0.2652,0.3451,0.2108,,,False,,1907.18
+1761,Pure_Hybrid_unfiltered,A large passenger jet sitting on top of an airport tarmac.,0.5676,1.3446,0.0,0.099,0.1921,0.1054,,,False,,1539.9
+2261,Pure_Hybrid_unfiltered,A woman in the water with a buoyant board stands on a court.,0.0,1.0936,0.0,0.3612,0.3384,0.148,,,False,,1587.82
+3255,Pure_Hybrid_unfiltered,Two people on skis in snow next to a mountain.,0.1387,1.0252,0.0,0.2,0.3,0.4813,,,False,,1505.78
+4395,Pure_Hybrid_unfiltered,A man with a suit stands in front of a brightly lit drapes - a woman showing off a red men's tie topped with,0.5151,1.0715,0.0,0.3872,0.3675,0.0401,,,False,,2595.3
+5193,Pure_Hybrid_unfiltered,Someones finger on their cell phone with a bottle and mp3 player on the cell phone screen,0.2965,0.6756,0.0,0.1124,0.0856,0.0014,,,True,cell phone; tv,1817.5
+6012,Pure_Hybrid_unfiltered,A CRATE OF PEACHES AND BIG GREEN APPLES.,0.8481,0.812,0.0,0.125,0.25,0.0103,,,False,,1994.31
+6213,Pure_Hybrid_unfiltered,"A bathroom with a toilet, sink and tub is shown through the doorway.",0.7592,1.123,0.0,0.4397,0.3562,0.5936,,,True,toilet,1899.93
+6771,Pure_Hybrid_unfiltered,"A woman in a purple victorian dress, hat, and a mask carries an umbrella.",0.0001,0.9962,0.188,0.5095,0.4525,0.272,,,True,umbrella,2497.29
+7278,Pure_Hybrid_unfiltered,A bird flying above a person surfing in the ocean.,0.752,1.161,0.0,0.446,0.4,0.1582,,,True,bird,2092.39
+7281,Pure_Hybrid_unfiltered,A group of horses are seen grazing on the other side of the water.,0.0003,1.8778,0.0,0.2326,0.2577,0.3553,,,False,,1778.16
+7386,Pure_Hybrid_unfiltered,A black motorcycle parked next to a lush green field.,0.4366,1.0683,0.0,0.2896,0.3777,0.3799,,,False,,1764.72
+8021,Pure_Hybrid_unfiltered,A man wearing a bow tie posing for a photo.,0.7393,1.0331,0.0,0.3156,0.4,0.0962,,,False,,1830.12
+8532,Pure_Hybrid_unfiltered,A man in a suit and sunglasses takes a selfie.,0.2145,1.6833,0.3247,0.4331,0.5729,0.4194,,,False,,1922.19
+9590,Pure_Hybrid_unfiltered,A man and woman preparing food in a kitchen with television in background.,0.1595,0.8533,0.0,0.1339,0.2538,0.0052,,,True,tv,1550.69
+10583,Pure_Hybrid_unfiltered,A grilled sandwich including vegetables is arranged on a long plate.,0.096,1.0219,0.0,0.253,0.3843,0.2222,,,False,,1963.34
+11122,Pure_Hybrid_unfiltered,A red stop sign hanging from a yellow traffic light.,0.7494,1.0856,0.2778,0.5319,0.5314,1.4174,,,True,traffic light,1842.27
+11813,Pure_Hybrid_unfiltered,A refrigerator that has been fitted with a tap and a thermometer.,0.0697,1.675,0.0,0.3351,0.3506,0.017,,,True,refrigerator,1793.53
+12062,Pure_Hybrid_unfiltered,A group of sheep grazing on a lush green field.,0.0018,1.185,0.0,0.2,0.3188,0.5058,,,False,,1136.43
+12748,Pure_Hybrid_unfiltered,A couple of horses standing on a grass covered field.,0.0095,1.4334,0.0,0.2,0.3,0.0012,,,False,,1265.02
+13201,Pure_Hybrid_unfiltered,A young man performing a stunt on his skateboard.,0.7265,1.3302,0.0,0.5203,0.5556,0.4184,,,False,,2340.29
+13291,Pure_Hybrid_unfiltered,A woman holding a blue frisbee over the top of her head.,0.11,0.9146,0.0,0.2688,0.2933,0.184,,,False,,1944.98
+13597,Pure_Hybrid_unfiltered,"A plate holding a slice of chocolate cake, napkin, and fork.",0.0007,0.9611,0.4172,0.4416,0.5455,2.5348,,,True,fork,2276.27
+13774,Pure_Hybrid_unfiltered,A single skier is the only person for miles of flat snow.,0.2889,0.937,0.0,0.155,0.2383,0.0688,,,False,,2360.62
+15272,Pure_Hybrid_unfiltered,A large passenger jet flying over the top of a forest.,0.0088,1.9096,0.0,0.1261,0.2588,0.0033,,,True,airplane,2199.01
+15497,Pure_Hybrid_unfiltered,A cat laying on a desk next to a computer mouse.,0.4542,0.9387,0.6034,0.7707,0.821,3.2886,,,True,dining table,2126.53
+15660,Pure_Hybrid_unfiltered,A man riding a kiteboard on top of the ocean.,0.0003,1.6767,0.0,0.3413,0.4721,0.2187,,,False,,2256.38
+15746,Pure_Hybrid_unfiltered,The yellow fire hydrant is next to the bushes.,0.0032,1.6102,0.0,0.4133,0.4444,1.5847,,,False,,2097.14
+16010,Pure_Hybrid_unfiltered,A herd of wild animals grazing on a lush green field.,0.8418,0.6839,0.0,0.4043,0.5092,0.36,,,False,,2541.39
+16439,Pure_Hybrid_unfiltered,There is a black computer and a white computer sitting side by side.,0.0281,1.2778,0.0,0.3524,0.3223,0.2827,,,False,,2088.69
+16502,Pure_Hybrid_unfiltered,A herd of sheep grazing on a lush green field.,0.8493,0.7172,0.0,0.3049,0.4535,0.2807,,,False,,1633.84
+16598,Pure_Hybrid_unfiltered,A man in a tie and dress shirt taking a picture with a cell phone,0.696,0.7492,0.0,0.4868,0.332,0.4099,,,False,,1712.87
+17029,Pure_Hybrid_unfiltered,A panting dog sitting down in the shade with a Frisbee,0.0027,1.4555,0.0,0.5556,0.4334,0.7411,,,False,,1944.46
+17031,Pure_Hybrid_unfiltered,A giraffe eating food that someone is giving it.,0.0002,1.02,0.0,0.3188,0.3567,1.0767,,,False,,1474.99
+17627,Pure_Hybrid_unfiltered,A red traffic light stopping traffic in street - A city at night with no people just a few vehicles.,0.3203,1.1503,0.0,0.1172,0.2018,0.0264,,,True,traffic light,2169.65
+18833,Pure_Hybrid_unfiltered,A cat laying on a bed next to a remote control.,0.0284,2.1478,0.0,0.4482,0.5417,0.6836,,,True,remote; bed,1542.62
+19221,Pure_Hybrid_unfiltered,"A wok filled with broccoli, chicken and oil.",0.7566,0.8923,0.0,0.102,0.25,0.5705,,,False,,1897.05
+19432,Pure_Hybrid_unfiltered,A tennis player swinging a racket to hit a ball and a tennis racquet.,0.0143,1.6738,0.0,0.3684,0.543,0.7928,,,False,,2561.86
+19786,Pure_Hybrid_unfiltered,A man with a racket stands on a court.,0.6408,1.0554,0.0,0.1235,0.2378,0.0226,,,True,tennis racket,1673.19
+19924,Pure_Hybrid_unfiltered,A boy with a bow tie sticks his tongue out for the camera.,0.8151,0.8276,0.0,0.3074,0.3223,0.1647,,,False,,2478.26
+20107,Pure_Hybrid_unfiltered,A fire hydrant with a chain dangling from it's side.,0.163,1.2944,0.0,0.3117,0.4073,0.9582,,,False,,3118.4
+21839,Pure_Hybrid_unfiltered,The bike is coming down the street with his lights on - Single black car stopped at a red light.,0.7818,0.956,0.0,0.3748,0.3502,0.1269,,,True,bicycle,6052.51
+21879,Pure_Hybrid_unfiltered,A pretty lady riding a surfboard while wearing a tight wetsuit.,0.8183,0.7085,0.0,0.0909,0.0961,0.1214,,,False,,8283.59
+21903,Pure_Hybrid_unfiltered,A woman in a striped dress feeding an elephant.,0.7903,0.9406,0.0,0.3507,0.4444,1.0237,,,False,,4093.89
+22192,Pure_Hybrid_unfiltered,A brown dog laying on a red blanket on bed.,0.064,1.292,0.0,0.3049,0.5669,0.5998,,,False,,2458.58
+22371,Pure_Hybrid_unfiltered,A man in a dress shirt and tie wearing glasses is frowning,0.5343,1.2885,0.0,0.5515,0.5545,0.395,,,False,,2061.04
+23937,Pure_Hybrid_unfiltered,A herd of sheep grazing on a lush green field.,0.017,0.611,0.0,0.1829,0.4535,0.3255,,,False,,2395.76
+25057,Pure_Hybrid_unfiltered,A woman throwing a frisbee on a field.,0.6717,1.057,0.0,0.5011,0.5821,1.4011,,,False,,1825.8
+25393,Pure_Hybrid_unfiltered,A man in a white shirt and tie giving a symbol with his hands.,0.0531,1.5695,0.0,0.2262,0.2453,0.0933,,,False,,2362.38
+27186,Pure_Hybrid_unfiltered,An adorable little girl holding a green leafy object in her right hand.,0.0027,0.8577,0.0,0.3686,0.3223,0.7106,,,False,,3223.76
+28452,Pure_Hybrid_unfiltered,A man standing in front of an open refrigerator filled with food.,0.037,1.2827,0.0,0.4464,0.3112,0.4865,,,True,person,3062.48
+29393,Pure_Hybrid_unfiltered,A German Shepard sitting on a purple striped pillow.,0.7453,1.0574,0.0,0.2184,0.2785,0.0092,,,False,,4247.68
+31248,Pure_Hybrid_unfiltered,A small living room with chairs and a foot stool is a meeting room with lots of seats to sit in.,0.204,1.1754,0.0,0.5736,0.4204,0.1525,,,False,,4288.3
+31620,Pure_Hybrid_unfiltered,A bride and a groom cut into a wedding cake together.,0.8601,0.6262,0.0001,0.6158,0.6989,1.4328,,,False,,3065.76
+31749,Pure_Hybrid_unfiltered,A person holding an old pocket watch in hand,0.0001,1.8318,0.0,0.0855,0.1857,0.0005,,,True,person,3131.26
+32811,Pure_Hybrid_unfiltered,A small boat is sitting in the middle of blue waters.,0.0002,1.3269,0.0,0.198,0.3232,0.347,,,False,,2714.74
+32901,Pure_Hybrid_unfiltered,Two men standing next to each other in front of a table full of alcohol.,0.0014,1.0503,0.2767,0.6404,0.415,0.449,,,False,,3568.31
+34417,Pure_Hybrid_unfiltered,A box filled with six donuts of assorted flavors.,0.8044,0.6143,0.0,0.2469,0.3567,0.1675,,,False,,3652.86
+34452,Pure_Hybrid_unfiltered,A little girl tossing a blue frisbee standing on a lush green field.,0.5433,0.7371,0.0,0.1923,0.2417,0.2005,,,False,,10692.06
+34760,Pure_Hybrid_unfiltered,"A bathroom with a stand-up shower, toilet and sink.",0.7437,1.1305,0.5969,0.8302,0.9513,1.9966,,,False,,3858.7
+34873,Pure_Hybrid_unfiltered,There is a large book shelf in this living room - A white stove top oven sitting inside of a kitchen.,0.5365,0.9584,0.0,0.4,0.3871,0.0866,,,True,book; oven,2087.71
+35279,Pure_Hybrid_unfiltered,A laptop is sitting on the couch next to the table.,0.3168,1.6037,0.0,0.3683,0.4803,0.3833,,,True,couch; dining table,1577.72
+35770,Pure_Hybrid_unfiltered,An empty bathroom with a sink and toilet underneath a hand drying towel.,0.212,1.3436,0.0,0.5102,0.376,0.4699,,,False,,1844.06
+36936,Pure_Hybrid_unfiltered,A little girl standing in front of a TV holding a Nintendo Wii controller.,0.7118,1.0392,0.0,0.1744,0.2868,0.2138,,,False,,5984.88
+38118,Pure_Hybrid_unfiltered,A man snowboarding down a snowpacked mountain side.,0.0,1.572,0.0,0.4213,0.4656,0.2008,,,False,,1550.91
+38210,Pure_Hybrid_unfiltered,A couple of men racing up the side of a snow covered slope.,0.2694,1.2103,0.0,0.2353,0.2985,0.2033,,,False,,1832.67
+38678,Pure_Hybrid_unfiltered,A woman eating a plate of food at a table.,0.0137,0.7473,0.0,0.3512,0.4248,0.3453,,,False,,1684.91
+39405,Pure_Hybrid_unfiltered,A man on a court with a tennis racket.,0.8006,1.294,0.0,0.1852,0.3567,0.8108,,,False,,3198.45
+39477,Pure_Hybrid_unfiltered,"A living room with a large picture window features a flat screen television set, red dog bed, chair, coffee table and couch.",0.8384,0.6839,0.1873,0.4882,0.4348,0.2274,,,True,dog; bed; chair,2540.4
+39785,Pure_Hybrid_unfiltered,A man holding a surfboard next to a wave filled body of water.,0.6914,0.8937,0.0,0.3713,0.2985,0.2776,,,False,,1882.9
+40083,Pure_Hybrid_unfiltered,A woman with arms wide open standing in a room filed with open umbrella.,0.7867,1.0829,0.0,0.1744,0.2868,0.3227,,,False,,1795.63
+41633,Pure_Hybrid_unfiltered,An orange truck in a parking lock next to a red sports car.,0.0008,1.028,0.0,0.3932,0.3846,0.6334,,,True,orange,1759.27
+42102,Pure_Hybrid_unfiltered,A man with a suit stands in front of a brightly lit drapes - a woman standing talking on a cell phone - two young boys in,0.0975,0.8288,0.0,0.4543,0.3585,0.0197,,,True,cell phone,2858.95
+42563,Pure_Hybrid_unfiltered,A person waiting at a train station for their train to arrive.,0.0011,1.0028,0.0,0.1613,0.1955,0.2683,,,True,person,1649.32
+43816,Pure_Hybrid_unfiltered,"The umpire, catcher and hitter are on a baseball field.",0.0726,0.5378,0.0,0.1695,0.3188,0.6042,,,False,,2406.92
+44195,Pure_Hybrid_unfiltered,A group of people skiing around a snow covered ski slope.,0.0,0.8619,0.0,0.481,0.604,0.8181,,,False,,1635.61
+45090,Pure_Hybrid_unfiltered,A man with a racket stands on a court.,0.7701,1.4313,0.0,0.1389,0.2222,0.009,,,True,tennis racket,2284.25
+46378,Pure_Hybrid_unfiltered,A couple of birds hanging off the side of a green tree.,0.0,1.0979,0.0,0.2151,0.2075,0.0005,,,False,,1619.62
+46463,Pure_Hybrid_unfiltered,"A flat bread sandwich filled with cheese, tomato and green gel.",0.0005,1.1996,0.0,0.4482,0.5417,0.6585,,,False,,1823.87
+47112,Pure_Hybrid_unfiltered,A large pizza placed on top of a table next to a wineglass.,0.0051,1.1486,0.0,0.4224,0.4835,1.0875,,,False,,2353.16
+47585,Pure_Hybrid_unfiltered,A man in a suit and black shirt stands in the rain with a black umbrella.,0.0014,0.9397,0.0,0.2465,0.4013,0.3408,,,False,,1914.86
+47828,Pure_Hybrid_unfiltered,A group of men standing next to each other near orange cones.,0.7156,1.2195,0.0,0.1075,0.1955,0.0223,,,True,orange,1728.38
+48555,Pure_Hybrid_unfiltered,A group of horses grazing in an open field with cast skies.,0.0176,2.0849,0.0,0.4464,0.415,0.4778,,,False,,1653.52
+48564,Pure_Hybrid_unfiltered,A man with a racket stands on a court.,0.587,1.1652,0.0,0.3549,0.4784,0.0973,,,True,tennis racket,1573.53
+49269,Pure_Hybrid_unfiltered,A couple of horses standing on top of a grass covered field.,0.248,1.2851,0.0,0.3647,0.2773,0.1257,,,False,,1691.17
+50006,Pure_Hybrid_unfiltered,A large body of water filled with boats along the forested shore.,0.0016,1.3245,0.0,0.1812,0.3697,0.5897,,,False,,1700.06
+50145,Pure_Hybrid_unfiltered,A woman walking down a street with a bag on top of her head.,0.4729,1.0802,0.0,0.5409,0.5155,0.6098,,,True,handbag,1825.04
+50149,Pure_Hybrid_unfiltered,A man with bunches of bananas stands next to them.,0.8465,1.2973,0.0,0.4901,0.4,1.7539,,,True,person,2075.12
+50326,Pure_Hybrid_unfiltered,A man standing on top of a beach next to a red umbrella.,0.0,1.0218,0.3439,0.7282,0.6234,1.1392,,,True,umbrella,1883.32
+50679,Pure_Hybrid_unfiltered,A pile of blood oranges sitting on display in a store.,0.778,0.9481,0.0,0.4043,0.3843,0.0287,,,False,,1837.92
+50828,Pure_Hybrid_unfiltered,A large white bed with a wooden head board.,0.773,1.3228,0.0,0.3897,0.4756,0.452,,,False,,1818.68
+50943,Pure_Hybrid_unfiltered,A person riding a surf board at the bottom of a huge wave.,0.0027,1.2214,0.32,0.6162,0.6234,0.9828,,,False,,1866.4
+51598,Pure_Hybrid_unfiltered,"A bathroom with a sink, mirror and bathtub.",0.4752,2.1818,0.0,0.1875,0.3653,0.3732,,,False,,1614.85
+52412,Pure_Hybrid_unfiltered,Several airplanes are parked near each other at an airport.,0.0007,2.3785,0.0,0.1648,0.2125,0.1383,,,False,,1507.96
+52565,Pure_Hybrid_unfiltered,A group of cows are grazing together in the grass.,0.0759,0.8137,0.0,0.3117,0.2268,0.0113,,,False,,1765.74
+53626,Pure_Hybrid_unfiltered,A couple of people are skiing in the snow near a hill.,0.3768,1.5385,0.0,0.4373,0.5259,0.5872,,,False,,1786.15
+54164,Pure_Hybrid_unfiltered,A surfer rides a medium sized wave on the beach.,0.7113,1.1282,0.0,0.3413,0.3777,0.2245,,,False,,1585.19
+54593,Pure_Hybrid_unfiltered,A young man holding a baseball while wearing a uniform.,0.6237,1.1067,0.4518,0.5699,0.5367,1.3133,,,False,,2201.48
+885,Pure_Hybrid_grounded,A young man serving a tennis ball to the other team.,0.7896,1.0193,0.2699,0.4055,0.4803,0.9619,,,False,,2455.95
+1000,Pure_Hybrid_grounded,A woman and two boys on a fence with tennis rackets.,0.474,0.9206,0.0,0.2652,0.3451,0.2108,,,False,,2061.74
+1761,Pure_Hybrid_grounded,An airplane at an airport with trucks in the back,0.0012,3.0815,0.0,0.2556,0.2486,0.0143,,,True,truck,1198.41
+2261,Pure_Hybrid_grounded,A young person is bodyboarding near another swimmer.,0.4579,2.135,0.0,0.2388,0.307,0.0626,,,False,,1256.38
+3255,Pure_Hybrid_grounded,A group of people skiing around a snow covered slope.,0.7295,1.1598,0.3021,0.5625,0.5,0.6301,,,False,,1431.74
+4395,Pure_Hybrid_grounded,"A young man stands in the doorway wearing a blue coat, sweater and tie, with brown pants and blue sneakers.",0.6242,0.7648,0.0,0.5569,0.5182,0.1374,,,False,,2062.96
+5193,Pure_Hybrid_grounded,a person is looking at a camera on a phone,0.0001,2.7257,0.0,0.1103,0.2427,0.0,,,True,cell phone,1400.54
+6012,Pure_Hybrid_grounded,An apple sitting next to a banana on a table.,0.8349,0.7424,0.0,0.4901,0.3188,0.8731,,,True,dining table,1585.86
+6213,Pure_Hybrid_grounded,"A bathroom with a toilet, sink and white toilet.",0.144,1.3726,0.0,0.3758,0.4171,0.4856,,,True,toilet,1448.26
+6771,Pure_Hybrid_grounded,"A woman in a purple Victoria dress, hat, and a mask carries an umbrella.",0.0133,0.8982,0.188,0.5095,0.4525,0.272,,,True,umbrella,1829.59
+7278,Pure_Hybrid_grounded,A bird flying above a person surfing in the ocean.,0.0019,1.3644,0.0,0.446,0.4,0.1582,,,True,bird,1628.21
+7281,Pure_Hybrid_grounded,A brown horse standing next to other horses on a sandy slope.,0.7394,1.1882,0.0,0.2843,0.2629,0.5662,,,False,,1350.5
+7386,Pure_Hybrid_grounded,A motorcycle with a rear view mirror reflected a tree.,0.0001,1.578,0.0,0.1376,0.2914,0.2782,,,False,,1555.19
+8021,Pure_Hybrid_grounded,A man in a suit and tie is outside smiling.,0.217,1.5853,0.0,0.3363,0.3578,0.2985,,,False,,1636.18
+8532,Pure_Hybrid_grounded,A man with glasses tying his tie in a living area.,0.0003,0.9027,0.0,0.4848,0.4334,0.5722,,,False,,1653.42
+9590,Pure_Hybrid_grounded,Three people sitting down together for a meal.,0.5126,1.5581,0.0,0.2871,0.3492,0.413,,,False,,1205.78
+10583,Pure_Hybrid_grounded,A pizza topped with tomatoes and basil leaves and a glass of cola on a picnic table.,0.0008,0.8607,0.0,0.3477,0.3885,0.1044,,,True,pizza,2154.84
+11122,Pure_Hybrid_grounded,A blue traffic sign under a cloudy sky.,0.6771,1.8914,0.0,0.1685,0.3492,0.5215,,,False,,1509.3
+11813,Pure_Hybrid_grounded,A refrigerator that has been fitted with a tap and a thermometer.,0.5473,2.0188,0.0,0.3351,0.3506,0.017,,,True,refrigerator,1685.62
+12062,Pure_Hybrid_grounded,A herd of sheep grazing on a lush green field.,0.7864,0.9759,0.0,0.2,0.3188,0.4592,,,False,,1550.23
+12748,Pure_Hybrid_grounded,A brown and white horse standing by a fence.,0.3344,1.2455,0.0,0.2469,0.3567,0.7705,,,False,,1957.91
+13201,Pure_Hybrid_grounded,A young man performing a stunt on his skateboard.,0.3625,1.5878,0.0,0.5203,0.5556,0.4184,,,False,,1655.11
+13291,Pure_Hybrid_grounded,A man holding a white frisbee while standing on a field.,0.0007,1.0073,0.0,0.5556,0.5092,0.8501,,,False,,1610.71
+13597,Pure_Hybrid_grounded,A piece of chocolate swirled cake on a plate.,0.7981,0.8837,0.5969,0.9799,0.9513,3.8785,,,False,,1541.57
+13774,Pure_Hybrid_grounded,A skier is the only person for miles of flat snow.,0.0006,1.0131,0.0,0.1563,0.2463,0.0752,,,False,,1428.9
+15272,Pure_Hybrid_grounded,A street sign with trees in the background.,0.4293,2.2971,0.0,0.2076,0.3144,0.2246,,,False,,1143.57
+15497,Pure_Hybrid_grounded,A cat is laying on a desk next to a computer mouse.,0.0346,1.4081,0.439,0.7504,0.7943,3.0646,,,True,dining table,1782.68
+15660,Pure_Hybrid_grounded,A kite that is laying down in the sand.,0.3774,1.6133,0.0,0.3507,0.3333,0.137,,,False,,1475.45
+15746,Pure_Hybrid_grounded,The yellow fire hydrant is next to the bushes.,0.7593,1.2652,0.0,0.4133,0.4444,1.5847,,,False,,1268.54
+16010,Pure_Hybrid_grounded,A group of zebra standing next to each other in a field.,0.0001,0.9972,0.0,0.4,0.391,0.2167,,,False,,1818.36
+16439,Pure_Hybrid_grounded,A laptop computer on a desk with a wireless keyboard and mouse.,0.0724,1.4052,0.0001,0.4688,0.6298,1.0482,,,True,keyboard; mouse,1607.04
+16502,Pure_Hybrid_grounded,A herd of sheep grazing on a lush green field.,0.6105,1.1876,0.0,0.3049,0.4535,0.2807,,,False,,1542.42
+16598,Pure_Hybrid_grounded,A person takes a photo of themselves in the bathroom.,0.5737,1.6059,0.0,0.2808,0.2125,0.0,,,False,,1290.8
+17029,Pure_Hybrid_grounded,A dog holds a Frisbee outside on the grass.,0.1232,1.149,0.0001,0.7472,0.7778,1.3889,,,False,,2396.16
+17031,Pure_Hybrid_grounded,Two giraffe standing next to each other on a grass covered field.,0.0,0.8118,0.0,0.1786,0.2075,0.637,,,False,,1679.43
+17627,Pure_Hybrid_grounded,A street scene of an intersection with vehicles going by.,0.294,2.6596,0.0,0.1099,0.2,0.1006,,,False,,1293.03
+18833,Pure_Hybrid_grounded,A cat laying on a bed next to a remote control.,0.0039,1.4288,0.0,0.4482,0.5417,0.6836,,,True,remote; bed,1556.73
+19221,Pure_Hybrid_grounded,A plate of food with broccoli and chicken.,0.8174,1.0138,0.0,0.2041,0.375,0.7307,,,False,,1790.47
+19432,Pure_Hybrid_grounded,A man on a blue tennis court waiting for a tennis ball.,0.7755,1.1461,0.4224,0.5011,0.6843,1.5047,,,False,,1759.28
+19786,Pure_Hybrid_grounded,a person in a striped sweater holding a wii remote,0.0001,2.2845,0.0,0.3468,0.2268,0.3016,,,False,,1454.22
+19924,Pure_Hybrid_grounded,A boy with a bow tie sticks his tongue out for the camera.,0.8287,1.0185,0.0,0.3074,0.3223,0.1647,,,False,,2415.99
+20107,Pure_Hybrid_grounded,A fire hydrant that is sitting near flowers.,0.2398,1.7533,0.0,0.3546,0.4178,1.0773,,,False,,1199.8
+21839,Pure_Hybrid_grounded,A black car stopped at a red light.,0.6184,1.588,0.0,0.1531,0.307,0.1023,,,False,,1426.04
+21879,Pure_Hybrid_grounded,A pretty lady riding a surfboard while wearing a tight wetsuit.,0.0,1.0256,0.0,0.0909,0.0961,0.1214,,,False,,1543.39
+21903,Pure_Hybrid_grounded,A woman in a striped dress feeding an elephant.,0.5017,1.2862,0.0,0.3507,0.4444,1.0237,,,False,,1280.17
+22192,Pure_Hybrid_grounded,A brown dog laying on a red blanket on bed,0.3524,1.3644,0.0,0.2439,0.5669,0.5998,,,False,,1280.81
+22371,Pure_Hybrid_grounded,Three black laptop computers in operation on a white table.,0.2776,0.8742,0.0,0.2675,0.1789,0.3603,,,False,,1638.74
+23937,Pure_Hybrid_grounded,A herd of sheep grazing on a lush green field.,0.1171,0.7554,0.0,0.1829,0.4535,0.3255,,,False,,1601.35
+25057,Pure_Hybrid_grounded,A woman throwing a frisbee on a field.,0.3474,0.9918,0.0,0.5011,0.5821,1.4011,,,False,,1476.37
+25393,Pure_Hybrid_grounded,A man in a white shirt and tie giving a symbol with his hands.,0.4458,1.5101,0.0,0.2262,0.2453,0.0933,,,False,,1833.31
+27186,Pure_Hybrid_grounded,A baby boy is laying on a couch.,0.0181,1.6474,0.0,0.125,0.2896,0.09,,,False,,1478.27
+28452,Pure_Hybrid_grounded,The man is in front of the open refrigerator in the kitchen.,0.0002,1.4398,0.0,0.2232,0.3112,0.5285,,,True,person,10147.42
+29393,Pure_Hybrid_grounded,A dog sitting and alert looking a thing.,0.0005,1.8537,0.0,0.2203,0.4357,0.3943,,,False,,3766.0
+31248,Pure_Hybrid_grounded,a living room with a couch a table and a chair,0.1357,2.2085,0.5332,0.6385,0.7273,2.1385,,,True,dining table,1381.16
+31620,Pure_Hybrid_grounded,A bride and groom are cutting their wedding cake.,0.7188,1.3085,0.5969,0.9799,0.9513,3.0761,,,False,,1763.42
+31749,Pure_Hybrid_grounded,A large grandfather clock painted on the side of a building.,0.0002,1.342,0.0,0.2778,0.3055,0.5459,,,False,,2335.67
+32811,Pure_Hybrid_grounded,"- An open living room, with a large screen TV.",0.0403,1.8337,0.0,0.061,0.1189,0.0,,,True,tv,1424.84
+32901,Pure_Hybrid_grounded,A group of people are sitting at a table eating.,0.6807,1.4496,0.0,0.446,0.4,0.4959,,,False,,1454.36
+34417,Pure_Hybrid_grounded,A person holding a box of doughnuts on a table,0.7143,1.157,0.0,0.25,0.3,0.1496,,,True,dining table,1616.01
+34452,Pure_Hybrid_grounded,A man tossing a frisbee on top of a green park.,0.8152,0.7346,0.0,0.2906,0.3284,0.3517,,,False,,1989.62
+34760,Pure_Hybrid_grounded,"A bathroom with a stand-up shower, toilet and sink.",0.446,1.2676,0.5969,0.8302,0.9513,1.9966,,,False,,2086.8
+34873,Pure_Hybrid_grounded,This is a living room with art on the walls and a TV.,0.4691,1.2354,0.0,0.3064,0.3562,0.0649,,,False,,1278.36
+35279,Pure_Hybrid_grounded,A laptop is sitting on the couch next to the table.,0.7212,0.8911,0.0,0.3683,0.4803,0.3833,,,True,couch; dining table,1972.56
+35770,Pure_Hybrid_grounded,An empty bathroom with a sink and toilet underneath a hand drying towel.,0.0015,1.5304,0.0,0.5102,0.376,0.4699,,,False,,1400.57
+36936,Pure_Hybrid_grounded,There is a TV with a bright picture on it.,0.0002,1.0489,0.0,0.1695,0.2268,0.1757,,,False,,1284.06
+38118,Pure_Hybrid_grounded,a person snowing down a snowy hill,0.046,2.0983,0.3768,0.55,0.6112,1.111,,,False,,1113.57
+38210,Pure_Hybrid_grounded,A person skis through a forest during a competition.,0.589,1.5869,0.0,0.2222,0.4444,0.3997,,,False,,1100.62
+38678,Pure_Hybrid_grounded,A man holding a plate with a donut and other food item on it.,0.6841,1.1475,0.3161,0.5946,0.5966,0.4692,,,False,,1280.1
+39405,Pure_Hybrid_grounded,A male in a white shirt is playing tennis.,0.6028,1.4948,0.0,0.3897,0.4756,0.5173,,,False,,938.52
+39477,Pure_Hybrid_grounded,A modern living room with a couch and tv.,0.0051,0.965,0.3549,0.5378,0.6292,0.7782,,,False,,1804.9
+39785,Pure_Hybrid_grounded,A man holding a surfboard next to a wave filled body of water.,0.0987,1.029,0.0,0.3713,0.2985,0.2776,,,False,,1495.83
+40083,Pure_Hybrid_grounded,A woman with arms wide open standing in a room filed with open umbrella.,0.784,0.991,0.0,0.1744,0.2868,0.3227,,,False,,1276.17
+41633,Pure_Hybrid_grounded,A red truck parked on top of a grass field.,0.0132,1.103,0.0,0.3512,0.4656,1.2943,,,False,,1323.95
+42102,Pure_Hybrid_grounded,"A young man stands in the doorway wearing a blue coat, sweater and tie with brown pants and blue sneakers.",0.033,0.6317,0.0,0.4055,0.4535,0.1855,,,False,,1640.66
+42563,Pure_Hybrid_grounded,A yellow and white train traveling down tracks next to other tracks.,0.5424,1.0701,0.0,0.2748,0.3506,0.54,,,False,,1162.16
+43816,Pure_Hybrid_grounded,A man on a field swinging a baseball bat.,0.1368,0.5602,0.0,0.4738,0.5556,1.1287,,,False,,1578.57
+44195,Pure_Hybrid_grounded,A person snowing down a snowy hill,0.1974,2.109,0.0001,0.4747,0.527,0.2532,,,False,,911.43
+45090,Pure_Hybrid_grounded,At least one surfer managed to get up on a good wave.,0.0,1.3907,0.0,0.1075,0.2629,0.0521,,,False,,1169.73
+46378,Pure_Hybrid_grounded,A chicken and cat walk in a barnyard.,0.0027,1.6592,0.0,0.1875,0.375,0.322,,,False,,1405.4
+46463,Pure_Hybrid_grounded,A sandwich is ready to be served on a white plate.,0.6795,1.4463,0.4172,0.673,0.5787,1.6555,,,False,,1419.31
+47112,Pure_Hybrid_grounded,A pizza with multiple toppings on a table.,0.0007,1.214,0.0,0.3207,0.4826,0.749,,,False,,2706.73
+47585,Pure_Hybrid_grounded,A man in a suit coat stands in the rain with a black umbrella.,0.0024,1.269,0.0,0.2143,0.4296,0.4408,,,False,,1836.75
+47828,Pure_Hybrid_grounded,A bridge built over a water is shining lights at dusk.,0.7043,1.2601,0.0,0.3683,0.5417,0.86,,,False,,1530.14
+48555,Pure_Hybrid_grounded,A brown horse standing next to other horses on a sandy slope.,0.7027,1.2923,0.0,0.1786,0.2075,0.4763,,,False,,1502.08
+48564,Pure_Hybrid_grounded,a person riding skis on a snowy surface,0.0004,2.0704,0.0,0.3119,0.3352,0.0824,,,False,,1280.78
+49269,Pure_Hybrid_grounded,Two horses in a field grazing near a dog are standing in the field,0.3082,1.2602,0.0,0.4488,0.362,0.445,,,False,,1649.31
+50006,Pure_Hybrid_grounded,A boat that is sitting in the water.,0.191,2.6972,0.0001,0.3814,0.5199,0.0962,,,False,,1114.33
+50145,Pure_Hybrid_grounded,A young woman stands by the post with a pink umbrella.,0.7774,0.8729,0.0,0.253,0.2882,0.0072,,,False,,1476.03
+50149,Pure_Hybrid_grounded,A person hand on a bundle of banana's among many others.,0.0324,1.7239,0.0,0.163,0.1955,0.0427,,,True,person,1440.29
+50326,Pure_Hybrid_grounded,a person throwing a frisbee on a beach,0.0003,1.6107,0.0,0.5257,0.5117,0.6441,,,True,frisbee,1355.62
+50679,Pure_Hybrid_grounded,A pile of orange sitting inside of net bags.,0.6567,1.4713,0.0,0.3507,0.3929,0.6266,,,False,,1296.29
+50828,Pure_Hybrid_grounded,A large white bed with a wooden head board.,0.7861,1.0179,0.0,0.3897,0.4756,0.452,,,False,,1451.27
+50943,Pure_Hybrid_grounded,A person riding a surf board at the bottom of a huge wave.,0.0697,0.9972,0.32,0.6162,0.6234,0.9828,,,False,,1480.84
+51598,Pure_Hybrid_grounded,"A bathroom with a sink, mirror and bathtub.",0.22,2.16,0.0,0.1875,0.3653,0.3732,,,False,,1827.34
+52412,Pure_Hybrid_grounded,"In the United States, an airplane is flying through the air.",0.0148,4.2638,0.0,0.1705,0.2037,0.4944,,,False,,1287.09
+52565,Pure_Hybrid_grounded,A herd of cow are walking in a field.,0.3052,1.4483,0.0,0.1852,0.3333,0.6291,,,False,,1242.02
+53626,Pure_Hybrid_grounded,A group of people are standing in the snow and holding skis.,0.0028,1.9688,0.3265,0.6593,0.7011,1.1397,,,False,,1503.95
+54164,Pure_Hybrid_grounded,A man riding a wave on top of a surfboard.,0.0053,0.9171,0.3549,0.5823,0.7554,1.1842,,,False,,1632.18
+54593,Pure_Hybrid_grounded,A baseball player slides into the base as the opposing team waits for the ball.,0.0021,1.4071,0.0,0.3626,0.3024,0.4006,,,False,,1650.87

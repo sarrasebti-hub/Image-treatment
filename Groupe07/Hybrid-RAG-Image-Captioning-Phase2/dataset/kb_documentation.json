@@ -1,0 +1,31 @@
+{
+  "knowledge_base_images": 10000,
+  "text_encoder": {
+    "model": "all-MiniLM-L6-v2",
+    "embedding_dim": 384,
+    "batch_size": 128,
+    "normalization": "L2 unit norm",
+    "storage_format": "PyTorch (.pt) + FAISS IndexFlatIP",
+    "index_type": "FAISS IndexFlatIP",
+    "similarity_metric": "Cosine (Inner Product on L2-normalized vectors)",
+    "index_size_mb": 14.65,
+    "encoding_time_sec_cpu": 586.38,
+    "encoding_time_sec_t4_gpu": 7.62,
+    "indexing_time_sec": 0.0202
+  },
+  "image_encoder": {
+    "model": "open_clip ViT-B-32 (openai)",
+    "embedding_dim": 512,
+    "batch_size": 32,
+    "normalization": "L2 unit norm",
+    "storage_format": "PyTorch (.pt) + FAISS IndexFlatIP",
+    "index_type": "FAISS IndexFlatIP",
+    "similarity_metric": "Cosine (Inner Product on L2-normalized vectors)",
+    "index_size_mb": 19.53
+  },
+  "retrieval_latency_ms": {
+    "dense_clip_faiss": 6.7,
+    "sparse_yolo_bm25": 26.97,
+    "hybrid_rrf": 38.85
+  }
+}

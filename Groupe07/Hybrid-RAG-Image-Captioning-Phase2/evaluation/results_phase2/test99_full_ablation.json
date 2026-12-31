@@ -1,0 +1,711 @@
+{
+  "systems": [
+    {
+      "name": "BLIP_Baseline",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.7177,
+        "BLEU-4": 0.4063,
+        "METEOR": 0.4961,
+        "ROUGE-L": 0.5854,
+        "CIDEr": 1.42
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.0202,
+        "CHAIR_i": 0.0163,
+        "attribute_hallucination_rate": 0.1313,
+        "relation_hallucination_rate": 0.1414,
+        "total_mentioned_objects": 123,
+        "hallucinated_objects_count": 2
+      },
+      "uncertainty": null,
+      "avg_latency_ms": null
+    },
+    {
+      "name": "Hybrid_RAG_v2",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.7646,
+        "BLEU-4": 0.3822,
+        "METEOR": 0.5258,
+        "ROUGE-L": 0.5983,
+        "CIDEr": 1.4186
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.0606,
+        "CHAIR_i": 0.0486,
+        "attribute_hallucination_rate": 0.1212,
+        "relation_hallucination_rate": 0.2424,
+        "total_mentioned_objects": 144,
+        "hallucinated_objects_count": 7
+      },
+      "uncertainty": null,
+      "avg_latency_ms": null
+    },
+    {
+      "name": "NoRAG_ObjectsOnly",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.4889,
+        "BLEU-4": 0.0917,
+        "METEOR": 0.252,
+        "ROUGE-L": 0.3771,
+        "CIDEr": 0.5302
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.2424,
+        "CHAIR_i": 0.1295,
+        "attribute_hallucination_rate": 0.0303,
+        "relation_hallucination_rate": 0.3434,
+        "total_mentioned_objects": 224,
+        "hallucinated_objects_count": 29
+      },
+      "uncertainty": {
+        "ece": {
+          "ECE": 0.158,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1]",
+              "count": 72,
+              "avg_confidence": 0.036,
+              "avg_quality": 0.1667
+            },
+            {
+              "bin": "[0.1, 0.2]",
+              "count": 15,
+              "avg_confidence": 0.1393,
+              "avg_quality": 0.2667
+            },
+            {
+              "bin": "[0.2, 0.3]",
+              "count": 4,
+              "avg_confidence": 0.2791,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.3, 0.4]",
+              "count": 3,
+              "avg_confidence": 0.3651,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.4, 0.5]",
+              "count": 2,
+              "avg_confidence": 0.4486,
+              "avg_quality": 0.5
+            },
+            {
+              "bin": "[0.5, 0.6]",
+              "count": 1,
+              "avg_confidence": 0.5909,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.6, 0.7]",
+              "count": 1,
+              "avg_confidence": 0.6241,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.7, 0.8]",
+              "count": 1,
+              "avg_confidence": 0.7874,
+              "avg_quality": 0.0
+            }
+          ]
+        },
+        "correlation_with_CIDEr": {
+          "pearson_r": -0.1005,
+          "pearson_p": 0.322145,
+          "spearman_rho": -0.1126,
+          "spearman_p": 0.267192
+        }
+      },
+      "avg_latency_ms": 2671.66
+    },
+    {
+      "name": "Pure_Dense_small",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.5066,
+        "BLEU-4": 0.1253,
+        "METEOR": 0.3347,
+        "ROUGE-L": 0.3841,
+        "CIDEr": 0.5405
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.2626,
+        "CHAIR_i": 0.2073,
+        "attribute_hallucination_rate": 0.303,
+        "relation_hallucination_rate": 0.4646,
+        "total_mentioned_objects": 164,
+        "hallucinated_objects_count": 34
+      },
+      "uncertainty": {
+        "ece": {
+          "ECE": 0.2167,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1]",
+              "count": 46,
+              "avg_confidence": 0.0189,
+              "avg_quality": 0.0652
+            },
+            {
+              "bin": "[0.1, 0.2]",
+              "count": 10,
+              "avg_confidence": 0.1445,
+              "avg_quality": 0.1
+            },
+            {
+              "bin": "[0.2, 0.3]",
+              "count": 3,
+              "avg_confidence": 0.2464,
+              "avg_quality": 0.3333
+            },
+            {
+              "bin": "[0.3, 0.4]",
+              "count": 2,
+              "avg_confidence": 0.3892,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.4, 0.5]",
+              "count": 3,
+              "avg_confidence": 0.4375,
+              "avg_quality": 0.6667
+            },
+            {
+              "bin": "[0.5, 0.6]",
+              "count": 5,
+              "avg_confidence": 0.5587,
+              "avg_quality": 0.4
+            },
+            {
+              "bin": "[0.6, 0.7]",
+              "count": 10,
+              "avg_confidence": 0.6678,
+              "avg_quality": 0.3
+            },
+            {
+              "bin": "[0.7, 0.8]",
+              "count": 13,
+              "avg_confidence": 0.7554,
+              "avg_quality": 0.1538
+            },
+            {
+              "bin": "[0.8, 0.9]",
+              "count": 7,
+              "avg_confidence": 0.8371,
+              "avg_quality": 0.1429
+            }
+          ]
+        },
+        "correlation_with_CIDEr": {
+          "pearson_r": 0.2218,
+          "pearson_p": 0.027327,
+          "spearman_rho": 0.0996,
+          "spearman_p": 0.326661
+        }
+      },
+      "avg_latency_ms": 2315.28
+    },
+    {
+      "name": "Pure_Sparse_small",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.4511,
+        "BLEU-4": 0.084,
+        "METEOR": 0.2836,
+        "ROUGE-L": 0.3476,
+        "CIDEr": 0.3423
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.3737,
+        "CHAIR_i": 0.25,
+        "attribute_hallucination_rate": 0.3333,
+        "relation_hallucination_rate": 0.4343,
+        "total_mentioned_objects": 168,
+        "hallucinated_objects_count": 42
+      },
+      "uncertainty": {
+        "ece": {
+          "ECE": 0.4207,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1]",
+              "count": 34,
+              "avg_confidence": 0.0159,
+              "avg_quality": 0.1471
+            },
+            {
+              "bin": "[0.1, 0.2]",
+              "count": 6,
+              "avg_confidence": 0.1442,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.2, 0.3]",
+              "count": 5,
+              "avg_confidence": 0.2485,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.3, 0.4]",
+              "count": 6,
+              "avg_confidence": 0.3506,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.4, 0.5]",
+              "count": 4,
+              "avg_confidence": 0.4562,
+              "avg_quality": 0.25
+            },
+            {
+              "bin": "[0.5, 0.6]",
+              "count": 1,
+              "avg_confidence": 0.5997,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.6, 0.7]",
+              "count": 3,
+              "avg_confidence": 0.6464,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.7, 0.8]",
+              "count": 20,
+              "avg_confidence": 0.7578,
+              "avg_quality": 0.05
+            },
+            {
+              "bin": "[0.8, 0.9]",
+              "count": 20,
+              "avg_confidence": 0.823,
+              "avg_quality": 0.05
+            }
+          ]
+        },
+        "correlation_with_CIDEr": {
+          "pearson_r": -0.1762,
+          "pearson_p": 0.081045,
+          "spearman_rho": -0.1655,
+          "spearman_p": 0.101646
+        }
+      },
+      "avg_latency_ms": 2739.73
+    },
+    {
+      "name": "Pure_Hybrid_small",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.4886,
+        "BLEU-4": 0.0988,
+        "METEOR": 0.3428,
+        "ROUGE-L": 0.3872,
+        "CIDEr": 0.4824
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.2828,
+        "CHAIR_i": 0.1977,
+        "attribute_hallucination_rate": 0.3434,
+        "relation_hallucination_rate": 0.4545,
+        "total_mentioned_objects": 177,
+        "hallucinated_objects_count": 35
+      },
+      "uncertainty": {
+        "ece": {
+          "ECE": 0.297,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1]",
+              "count": 42,
+              "avg_confidence": 0.0175,
+              "avg_quality": 0.119
+            },
+            {
+              "bin": "[0.1, 0.2]",
+              "count": 4,
+              "avg_confidence": 0.1428,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.2, 0.3]",
+              "count": 8,
+              "avg_confidence": 0.2486,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.3, 0.4]",
+              "count": 3,
+              "avg_confidence": 0.338,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.4, 0.5]",
+              "count": 4,
+              "avg_confidence": 0.4597,
+              "avg_quality": 0.25
+            },
+            {
+              "bin": "[0.5, 0.6]",
+              "count": 6,
+              "avg_confidence": 0.5473,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.6, 0.7]",
+              "count": 5,
+              "avg_confidence": 0.6647,
+              "avg_quality": 0.4
+            },
+            {
+              "bin": "[0.7, 0.8]",
+              "count": 17,
+              "avg_confidence": 0.7524,
+              "avg_quality": 0.1765
+            },
+            {
+              "bin": "[0.8, 0.9]",
+              "count": 10,
+              "avg_confidence": 0.8323,
+              "avg_quality": 0.2
+            }
+          ]
+        },
+        "correlation_with_CIDEr": {
+          "pearson_r": 0.0005,
+          "pearson_p": 0.996301,
+          "spearman_rho": -0.0964,
+          "spearman_p": 0.342556
+        }
+      },
+      "avg_latency_ms": 2372.33
+    }
+  ],
+  "statistical_comparisons_CIDEr": [
+    {
+      "comparison": "Hybrid_RAG_v2 vs BLIP_Baseline",
+      "n": 99,
+      "mean_a": 1.42,
+      "mean_b": 1.4186,
+      "mean_diff": -0.0014,
+      "shapiro_wilk_p": 0.0,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 396.0,
+      "p_value": 0.352489,
+      "corrected_alpha": 0.003333,
+      "significant": false,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.0934,
+      "ci_95": [
+        -0.0965,
+        0.0937
+      ],
+      "post_hoc_power": 0.0033
+    },
+    {
+      "comparison": "NoRAG_ObjectsOnly vs BLIP_Baseline",
+      "n": 99,
+      "mean_a": 1.42,
+      "mean_b": 0.5302,
+      "mean_diff": -0.8898,
+      "shapiro_wilk_p": 0.000143,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 408.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.003333,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.7251,
+      "ci_95": [
+        -1.1032,
+        -0.6764
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Dense_small vs BLIP_Baseline",
+      "n": 99,
+      "mean_a": 1.42,
+      "mean_b": 0.5405,
+      "mean_diff": -0.8796,
+      "shapiro_wilk_p": 0.000542,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 552.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.003333,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.6746,
+      "ci_95": [
+        -1.1007,
+        -0.6584
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Sparse_small vs BLIP_Baseline",
+      "n": 99,
+      "mean_a": 1.42,
+      "mean_b": 0.3423,
+      "mean_diff": -1.0777,
+      "shapiro_wilk_p": 1.9e-05,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 205.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.003333,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.7963,
+      "ci_95": [
+        -1.298,
+        -0.8574
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Hybrid_small vs BLIP_Baseline",
+      "n": 99,
+      "mean_a": 1.42,
+      "mean_b": 0.4824,
+      "mean_diff": -0.9376,
+      "shapiro_wilk_p": 0.012705,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 495.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.003333,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.6946,
+      "ci_95": [
+        -1.1597,
+        -0.7156
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "NoRAG_ObjectsOnly vs Hybrid_RAG_v2",
+      "n": 99,
+      "mean_a": 1.4186,
+      "mean_b": 0.5302,
+      "mean_diff": -0.8884,
+      "shapiro_wilk_p": 1.4e-05,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 330.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.003333,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.7524,
+      "ci_95": [
+        -1.0906,
+        -0.6861
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Dense_small vs Hybrid_RAG_v2",
+      "n": 99,
+      "mean_a": 1.4186,
+      "mean_b": 0.5405,
+      "mean_diff": -0.8781,
+      "shapiro_wilk_p": 7e-06,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 293.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.003333,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.7474,
+      "ci_95": [
+        -1.0779,
+        -0.6784
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Sparse_small vs Hybrid_RAG_v2",
+      "n": 99,
+      "mean_a": 1.4186,
+      "mean_b": 0.3423,
+      "mean_diff": -1.0763,
+      "shapiro_wilk_p": 0.0,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 106.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.003333,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.831,
+      "ci_95": [
+        -1.28,
+        -0.8726
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Hybrid_small vs Hybrid_RAG_v2",
+      "n": 99,
+      "mean_a": 1.4186,
+      "mean_b": 0.4824,
+      "mean_diff": -0.9362,
+      "shapiro_wilk_p": 0.000188,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 261.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.003333,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.7592,
+      "ci_95": [
+        -1.1386,
+        -0.7339
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Dense_small vs NoRAG_ObjectsOnly",
+      "n": 99,
+      "mean_a": 0.5302,
+      "mean_b": 0.5405,
+      "mean_diff": 0.0103,
+      "shapiro_wilk_p": 0.014365,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 2433.0,
+      "p_value": 0.883454,
+      "corrected_alpha": 0.003333,
+      "significant": false,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.0147,
+      "ci_95": [
+        -0.1228,
+        0.1433
+      ],
+      "post_hoc_power": 0.0037
+    },
+    {
+      "comparison": "Pure_Sparse_small vs NoRAG_ObjectsOnly",
+      "n": 99,
+      "mean_a": 0.5302,
+      "mean_b": 0.3423,
+      "mean_diff": -0.1879,
+      "shapiro_wilk_p": 5e-06,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 1377.0,
+      "p_value": 0.000127,
+      "corrected_alpha": 0.003333,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.3852,
+      "ci_95": [
+        -0.3014,
+        -0.0744
+      ],
+      "post_hoc_power": 0.6098
+    },
+    {
+      "comparison": "Pure_Hybrid_small vs NoRAG_ObjectsOnly",
+      "n": 99,
+      "mean_a": 0.5302,
+      "mean_b": 0.4824,
+      "mean_diff": -0.0478,
+      "shapiro_wilk_p": 0.000174,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 2073.0,
+      "p_value": 0.160588,
+      "corrected_alpha": 0.003333,
+      "significant": false,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.141,
+      "ci_95": [
+        -0.1754,
+        0.0797
+      ],
+      "post_hoc_power": 0.0138
+    },
+    {
+      "comparison": "Pure_Sparse_small vs Pure_Dense_small",
+      "n": 99,
+      "mean_a": 0.5405,
+      "mean_b": 0.3423,
+      "mean_diff": -0.1982,
+      "shapiro_wilk_p": 0.000479,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 1348.0,
+      "p_value": 0.000342,
+      "corrected_alpha": 0.003333,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.3599,
+      "ci_95": [
+        -0.3223,
+        -0.074
+      ],
+      "post_hoc_power": 0.5649
+    },
+    {
+      "comparison": "Pure_Hybrid_small vs Pure_Dense_small",
+      "n": 99,
+      "mean_a": 0.5405,
+      "mean_b": 0.4824,
+      "mean_diff": -0.0581,
+      "shapiro_wilk_p": 0.0,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 1365.0,
+      "p_value": 0.164135,
+      "corrected_alpha": 0.003333,
+      "significant": false,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.1398,
+      "ci_95": [
+        -0.1777,
+        0.0615
+      ],
+      "post_hoc_power": 0.0232
+    },
+    {
+      "comparison": "Pure_Hybrid_small vs Pure_Sparse_small",
+      "n": 99,
+      "mean_a": 0.3423,
+      "mean_b": 0.4824,
+      "mean_diff": 0.1401,
+      "shapiro_wilk_p": 0.0,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 1241.0,
+      "p_value": 0.002851,
+      "corrected_alpha": 0.003333,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.2998,
+      "ci_95": [
+        0.0328,
+        0.2473
+      ],
+      "post_hoc_power": 0.3446
+    }
+  ]
+}
