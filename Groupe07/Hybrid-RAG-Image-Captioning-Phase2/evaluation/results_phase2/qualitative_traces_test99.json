@@ -1,0 +1,440 @@
+{
+  "success_examples": [
+    {
+      "image_id": 15497,
+      "image_name": "000000015497.jpg",
+      "detected_objects": [
+        "mouse",
+        "cat"
+      ],
+      "retrieved_image_ids": [
+        278309,
+        94087,
+        274537,
+        36484,
+        432212
+      ],
+      "generated_caption": "A cat laying on a desk next to a computer mouse.",
+      "references": [
+        "A cat laying on top of a couch next to a computer mouse.",
+        "A cat playing with an old computer mouse.",
+        "A cat is sitting while holding a computer mouse.",
+        "A cat is playing with a computer mouse.",
+        "A cat and a computer mouse on the ground."
+      ],
+      "confidence": 0.4542,
+      "CIDEr": 3.2886,
+      "ROUGE-L": 0.821,
+      "hallucinated_objects": [
+        "dining table"
+      ]
+    },
+    {
+      "image_id": 13597,
+      "image_name": "000000013597.jpg",
+      "detected_objects": [
+        "cake",
+        "dining table"
+      ],
+      "retrieved_image_ids": [
+        15155,
+        519182,
+        487687,
+        58732,
+        314497
+      ],
+      "generated_caption": "A plate holding a slice of chocolate cake, napkin, and fork.",
+      "references": [
+        "A piece of chocolate cake on a plate.",
+        "a yellow and white plate with a piece of chocolate cake",
+        "a piece of a chocolate cake on a plate",
+        "A piece of chocolate pie sitting on top of a plate.",
+        "A slice of chocolate cake is on a small plate."
+      ],
+      "confidence": 0.0007,
+      "CIDEr": 2.5348,
+      "ROUGE-L": 0.5455,
+      "hallucinated_objects": [
+        "fork"
+      ]
+    },
+    {
+      "image_id": 34760,
+      "image_name": "000000034760.jpg",
+      "detected_objects": [
+        "sink",
+        "toilet",
+        "bottle"
+      ],
+      "retrieved_image_ids": [
+        251229,
+        490567,
+        412090,
+        124300,
+        45181
+      ],
+      "generated_caption": "A bathroom with a stand-up shower, toilet and sink.",
+      "references": [
+        "A small and near bathroom that's inside someone's house.",
+        "Cleaning products are on the counter of the bathroom.",
+        "a bathroom with a long counter that has cleaning products on it",
+        "A bathroom with a shower, toilet, and sink.",
+        "A full view of a bathroom with sink and toilet in the back."
+      ],
+      "confidence": 0.7437,
+      "CIDEr": 1.9966,
+      "ROUGE-L": 0.9513,
+      "hallucinated_objects": []
+    },
+    {
+      "image_id": 50149,
+      "image_name": "000000050149.jpg",
+      "detected_objects": [
+        "banana",
+        "person"
+      ],
+      "retrieved_image_ids": [
+        179904,
+        158722,
+        305366,
+        362971,
+        58231
+      ],
+      "generated_caption": "A man with bunches of bananas stands next to them.",
+      "references": [
+        "A group of bunches of bananas are shown hanging together.",
+        "Bunches of bananas hanging from a fruit stand display.",
+        "A group of bananas that are hanging from string.",
+        "Bunches of bananas are hanging from a fruit stand.",
+        "Many bunches of bright yellow bananas hanging on display."
+      ],
+      "confidence": 0.8465,
+      "CIDEr": 1.7539,
+      "ROUGE-L": 0.4,
+      "hallucinated_objects": [
+        "person"
+      ]
+    },
+    {
+      "image_id": 15746,
+      "image_name": "000000015746.jpg",
+      "detected_objects": [
+        "fire hydrant"
+      ],
+      "retrieved_image_ids": [
+        52005,
+        134951,
+        505546,
+        7772,
+        256037
+      ],
+      "generated_caption": "The yellow fire hydrant is next to the bushes.",
+      "references": [
+        "A fire hydrant is standing amid some grass.",
+        "A red and black fire hydrant is positioned in front of a dwelling.",
+        "A fire hydrant in front of a house with overgrown grass",
+        "A picture of a fire hydrant in the grass.",
+        "The fire hydrant in the green grass is red."
+      ],
+      "confidence": 0.0032,
+      "CIDEr": 1.5847,
+      "ROUGE-L": 0.4444,
+      "hallucinated_objects": []
+    }
+  ],
+  "failure_examples": [
+    {
+      "image_id": 31749,
+      "image_name": "000000031749.jpg",
+      "detected_objects": [
+        "clock"
+      ],
+      "retrieved_image_ids": [
+        421533,
+        390365,
+        7504,
+        246880,
+        251249
+      ],
+      "generated_caption": "A person holding an old pocket watch in hand",
+      "references": [
+        "A demonic looking chucky like doll standing next to a white clock.",
+        "A painting of a doll sitting down and a clock close by.",
+        "A disturbing doll sits next to a clock in a mirrored image.",
+        "A red headed doll sitting next to a clock.",
+        "A mirror image of a red haired doll clock."
+      ],
+      "confidence": 0.0001,
+      "CIDEr": 0.0005,
+      "ROUGE-L": 0.1857,
+      "hallucinated_objects": [
+        "person"
+      ]
+    },
+    {
+      "image_id": 46378,
+      "image_name": "000000046378.jpg",
+      "detected_objects": [
+        "cat",
+        "bird"
+      ],
+      "retrieved_image_ids": [
+        478586,
+        126751,
+        279341,
+        258789,
+        575
+      ],
+      "generated_caption": "A couple of birds hanging off the side of a green tree.",
+      "references": [
+        "A cat eating a bird it has caught.",
+        "A white cat caught a bird outside on a patio.",
+        "Grey house cat devours a song bird on a door step",
+        "A long haired cat eating a dead bird.",
+        "A cat eating a dead bird on the ground."
+      ],
+      "confidence": 0.0,
+      "CIDEr": 0.0005,
+      "ROUGE-L": 0.2075,
+      "hallucinated_objects": []
+    },
+    {
+      "image_id": 12748,
+      "image_name": "000000012748.jpg",
+      "detected_objects": [
+        "horse",
+        "person"
+      ],
+      "retrieved_image_ids": [
+        63516,
+        305363,
+        328289,
+        26521,
+        543469
+      ],
+      "generated_caption": "A couple of horses standing on a grass covered field.",
+      "references": [
+        "A man and child next to a horse.",
+        "a little boy touching the nose of a brown horse",
+        "A man holding a baby whose petting a horse.",
+        "a man letting his baby pet a horse",
+        "man holding a baby and petting a horse"
+      ],
+      "confidence": 0.0095,
+      "CIDEr": 0.0012,
+      "ROUGE-L": 0.3,
+      "hallucinated_objects": []
+    },
+    {
+      "image_id": 5193,
+      "image_name": "000000005193.jpg",
+      "detected_objects": [
+        "person",
+        "bottle",
+        "kite",
+        "cell phone"
+      ],
+      "retrieved_image_ids": [
+        463474,
+        265737,
+        94817,
+        525318,
+        75971
+      ],
+      "generated_caption": "Someones finger on their cell phone with a bottle and mp3 player on the cell phone screen",
+      "references": [
+        "Man and boys holding two surfboards getting picture taken.",
+        "A group of people in room with surfboards.",
+        "Boys posing for a picture beside two surf boards.",
+        "A group of people pose for a picture while a man holds two surfboards.",
+        "a group of people who are posing for a picture"
+      ],
+      "confidence": 0.2965,
+      "CIDEr": 0.0014,
+      "ROUGE-L": 0.0856,
+      "hallucinated_objects": [
+        "cell phone",
+        "tv"
+      ]
+    },
+    {
+      "image_id": 15272,
+      "image_name": "000000015272.jpg",
+      "detected_objects": [
+        "traffic light"
+      ],
+      "retrieved_image_ids": [
+        300929,
+        212501,
+        353551,
+        80739,
+        29755
+      ],
+      "generated_caption": "A large passenger jet flying over the top of a forest.",
+      "references": [
+        "A red light is a wonderful contrast to the pink leaves on trees",
+        "A stoplight that has turned red on a road lined with trees that are in bloom.",
+        "A traffic light in front of trees with white blossoms.",
+        "a beautiful red bud tree full of flowers under a stop light",
+        "A traffic light hanging in front of blossoming trees."
+      ],
+      "confidence": 0.0088,
+      "CIDEr": 0.0033,
+      "ROUGE-L": 0.2588,
+      "hallucinated_objects": [
+        "airplane"
+      ]
+    }
+  ],
+  "hallucination_examples": [
+    {
+      "image_id": 31749,
+      "image_name": "000000031749.jpg",
+      "detected_objects": [
+        "clock"
+      ],
+      "retrieved_image_ids": [
+        421533,
+        390365,
+        7504,
+        246880,
+        251249
+      ],
+      "generated_caption": "A person holding an old pocket watch in hand",
+      "references": [
+        "A demonic looking chucky like doll standing next to a white clock.",
+        "A painting of a doll sitting down and a clock close by.",
+        "A disturbing doll sits next to a clock in a mirrored image.",
+        "A red headed doll sitting next to a clock.",
+        "A mirror image of a red haired doll clock."
+      ],
+      "confidence": 0.0001,
+      "CIDEr": 0.0005,
+      "ROUGE-L": 0.1857,
+      "hallucinated_objects": [
+        "person"
+      ]
+    },
+    {
+      "image_id": 5193,
+      "image_name": "000000005193.jpg",
+      "detected_objects": [
+        "person",
+        "bottle",
+        "kite",
+        "cell phone"
+      ],
+      "retrieved_image_ids": [
+        463474,
+        265737,
+        94817,
+        525318,
+        75971
+      ],
+      "generated_caption": "Someones finger on their cell phone with a bottle and mp3 player on the cell phone screen",
+      "references": [
+        "Man and boys holding two surfboards getting picture taken.",
+        "A group of people in room with surfboards.",
+        "Boys posing for a picture beside two surf boards.",
+        "A group of people pose for a picture while a man holds two surfboards.",
+        "a group of people who are posing for a picture"
+      ],
+      "confidence": 0.2965,
+      "CIDEr": 0.0014,
+      "ROUGE-L": 0.0856,
+      "hallucinated_objects": [
+        "cell phone",
+        "tv"
+      ]
+    },
+    {
+      "image_id": 15272,
+      "image_name": "000000015272.jpg",
+      "detected_objects": [
+        "traffic light"
+      ],
+      "retrieved_image_ids": [
+        300929,
+        212501,
+        353551,
+        80739,
+        29755
+      ],
+      "generated_caption": "A large passenger jet flying over the top of a forest.",
+      "references": [
+        "A red light is a wonderful contrast to the pink leaves on trees",
+        "A stoplight that has turned red on a road lined with trees that are in bloom.",
+        "A traffic light in front of trees with white blossoms.",
+        "a beautiful red bud tree full of flowers under a stop light",
+        "A traffic light hanging in front of blossoming trees."
+      ],
+      "confidence": 0.0088,
+      "CIDEr": 0.0033,
+      "ROUGE-L": 0.2588,
+      "hallucinated_objects": [
+        "airplane"
+      ]
+    },
+    {
+      "image_id": 9590,
+      "image_name": "000000009590.jpg",
+      "detected_objects": [
+        "person",
+        "bottle",
+        "cup",
+        "bowl",
+        "clock",
+        "dining table"
+      ],
+      "retrieved_image_ids": [
+        578369,
+        281679,
+        407482,
+        63231,
+        484273
+      ],
+      "generated_caption": "A man and woman preparing food in a kitchen with television in background.",
+      "references": [
+        "A group of people sitting around a wooden table.",
+        "A group of guys are sitting at a table eating and laughing.",
+        "A group of men are sitting around a table.",
+        "A group of young males sitting around eating a meal.",
+        "A group of men sipping drinks and talking at a table."
+      ],
+      "confidence": 0.1595,
+      "CIDEr": 0.0052,
+      "ROUGE-L": 0.2538,
+      "hallucinated_objects": [
+        "tv"
+      ]
+    },
+    {
+      "image_id": 45090,
+      "image_name": "000000045090.jpg",
+      "detected_objects": [
+        "person"
+      ],
+      "retrieved_image_ids": [
+        81374,
+        325080,
+        509415,
+        215664,
+        130757
+      ],
+      "generated_caption": "A man with a racket stands on a court.",
+      "references": [
+        "A couple of men in the water on surfboards.",
+        "People on a wave using a surf board in the ocean.",
+        "People riding the high waves on their surfboards.",
+        "Two surfers riding the waves in the ocean.",
+        "Two surfers riding the waves in the ocean."
+      ],
+      "confidence": 0.7701,
+      "CIDEr": 0.009,
+      "ROUGE-L": 0.2222,
+      "hallucinated_objects": [
+        "tennis racket"
+      ]
+    }
+  ]
+}

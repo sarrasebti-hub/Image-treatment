@@ -1,0 +1,32 @@
+# Interface
+streamlit
+pillow
+
+# Deep Learning & Encoders
+torch
+torchvision
+ultralytics
+open_clip_torch
+transformers
+sentencepiece
+sentence-transformers
+
+# Retrieval
+faiss-cpu
+rank-bm25
+
+# Data & Statistics
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+tqdm
+
+# Evaluation
+nltk
+rouge-score
+pycocotools
+pycocoevalcap
+bert-score

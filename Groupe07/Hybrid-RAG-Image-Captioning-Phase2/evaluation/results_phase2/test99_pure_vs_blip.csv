@@ -1,0 +1,4 @@
+name,images_evaluated,BLEU-1,BLEU-4,METEOR,ROUGE-L,CIDEr,SPICE,BERTScore_F1,CHAIR_s,CHAIR_i,attribute_hallucination_rate,relation_hallucination_rate,avg_latency_ms
+BLIP_Baseline,99,0.7177,0.4063,0.4961,0.5854,1.42,,,0.0202,0.0163,0.1313,0.1414,
+Hybrid_RAG_v2,99,0.7646,0.3822,0.5258,0.5983,1.4186,,,0.0606,0.0486,0.1212,0.2424,
+Pure_Hybrid_small,99,0.4886,0.0988,0.3428,0.3872,0.4824,,,0.2828,0.1977,0.3434,0.4545,2372.33

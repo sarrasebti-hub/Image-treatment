@@ -1,0 +1,88 @@
+{
+  "best_config": {
+    "top_k": 1,
+    "chunk_tokens": 128,
+    "temperature": 0.1,
+    "similarity_threshold": 0.7
+  },
+  "trials": [
+    {
+      "parameter": "top_k",
+      "value": 1,
+      "cv10_cider_mean": 0.0703,
+      "cv10_cider_std": 0.0963
+    },
+    {
+      "parameter": "top_k",
+      "value": 3,
+      "cv10_cider_mean": 0.0679,
+      "cv10_cider_std": 0.1039
+    },
+    {
+      "parameter": "top_k",
+      "value": 5,
+      "cv10_cider_mean": 0.0689,
+      "cv10_cider_std": 0.1067
+    },
+    {
+      "parameter": "top_k",
+      "value": 10,
+      "cv10_cider_mean": 0.0681,
+      "cv10_cider_std": 0.1009
+    },
+    {
+      "parameter": "chunk_tokens",
+      "value": 128,
+      "cv10_cider_mean": 0.0722,
+      "cv10_cider_std": 0.1019
+    },
+    {
+      "parameter": "chunk_tokens",
+      "value": 256,
+      "cv10_cider_mean": 0.0716,
+      "cv10_cider_std": 0.1
+    },
+    {
+      "parameter": "chunk_tokens",
+      "value": 512,
+      "cv10_cider_mean": 0.071,
+      "cv10_cider_std": 0.0981
+    },
+    {
+      "parameter": "temperature",
+      "value": 0.1,
+      "cv10_cider_mean": 0.0722,
+      "cv10_cider_std": 0.1019
+    },
+    {
+      "parameter": "temperature",
+      "value": 0.5,
+      "cv10_cider_mean": 0.0668,
+      "cv10_cider_std": 0.0985
+    },
+    {
+      "parameter": "temperature",
+      "value": 1.0,
+      "cv10_cider_mean": 0.0638,
+      "cv10_cider_std": 0.104
+    },
+    {
+      "parameter": "similarity_threshold",
+      "value": 0.5,
+      "cv10_cider_mean": 0.0703,
+      "cv10_cider_std": 0.0963
+    },
+    {
+      "parameter": "similarity_threshold",
+      "value": 0.7,
+      "cv10_cider_mean": 0.0724,
+      "cv10_cider_std": 0.1021
+    },
+    {
+      "parameter": "similarity_threshold",
+      "value": 0.9,
+      "cv10_cider_mean": 0.063,
+      "cv10_cider_std": 0.1056
+    }
+  ]
+}

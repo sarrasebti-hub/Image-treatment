@@ -1,0 +1,815 @@
+{
+  "systems": [
+    {
+      "name": "BLIP_Baseline_99",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.7177,
+        "BLEU-4": 0.4063,
+        "METEOR": 0.4961,
+        "ROUGE-L": 0.5854,
+        "CIDEr": 1.42,
+        "BERTScore_F1": 0.8822
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.0202,
+        "CHAIR_i": 0.0163,
+        "attribute_hallucination_rate": 0.1313,
+        "relation_hallucination_rate": 0.1414,
+        "total_mentioned_objects": 123,
+        "hallucinated_objects_count": 2
+      },
+      "uncertainty": null,
+      "avg_latency_ms": null
+    },
+    {
+      "name": "Hybrid_RAG_v2_99",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.7646,
+        "BLEU-4": 0.3822,
+        "METEOR": 0.5258,
+        "ROUGE-L": 0.5983,
+        "CIDEr": 1.4186,
+        "BERTScore_F1": 0.8965
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.0606,
+        "CHAIR_i": 0.0486,
+        "attribute_hallucination_rate": 0.1212,
+        "relation_hallucination_rate": 0.2424,
+        "total_mentioned_objects": 144,
+        "hallucinated_objects_count": 7
+      },
+      "uncertainty": null,
+      "avg_latency_ms": null
+    },
+    {
+      "name": "Pure_Hybrid_small_99",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.5287,
+        "BLEU-4": 0.1327,
+        "METEOR": 0.3616,
+        "ROUGE-L": 0.4207,
+        "CIDEr": 0.6111,
+        "BERTScore_F1": 0.8538
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.1818,
+        "CHAIR_i": 0.1411,
+        "attribute_hallucination_rate": 0.2626,
+        "relation_hallucination_rate": 0.404,
+        "total_mentioned_objects": 163,
+        "hallucinated_objects_count": 23
+      },
+      "uncertainty": {
+        "ece": {
+          "ECE": 0.2876,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1]",
+              "count": 40,
+              "avg_confidence": 0.013,
+              "avg_quality": 0.15
+            },
+            {
+              "bin": "[0.1, 0.2]",
+              "count": 7,
+              "avg_confidence": 0.1493,
+              "avg_quality": 0.4286
+            },
+            {
+              "bin": "[0.2, 0.3]",
+              "count": 5,
+              "avg_confidence": 0.2497,
+              "avg_quality": 0.2
+            },
+            {
+              "bin": "[0.3, 0.4]",
+              "count": 7,
+              "avg_confidence": 0.3411,
+              "avg_quality": 0.1429
+            },
+            {
+              "bin": "[0.4, 0.5]",
+              "count": 6,
+              "avg_confidence": 0.4537,
+              "avg_quality": 0.1667
+            },
+            {
+              "bin": "[0.5, 0.6]",
+              "count": 6,
+              "avg_confidence": 0.5444,
+              "avg_quality": 0.1667
+            },
+            {
+              "bin": "[0.6, 0.7]",
+              "count": 9,
+              "avg_confidence": 0.6482,
+              "avg_quality": 0.1111
+            },
+            {
+              "bin": "[0.7, 0.8]",
+              "count": 15,
+              "avg_confidence": 0.7524,
+              "avg_quality": 0.2667
+            },
+            {
+              "bin": "[0.8, 0.9]",
+              "count": 4,
+              "avg_confidence": 0.824,
+              "avg_quality": 0.0
+            }
+          ]
+        },
+        "correlation_with_CIDEr": {
+          "pearson_r": 0.144,
+          "pearson_p": 0.15512,
+          "spearman_rho": 0.1656,
+          "spearman_p": 0.10142
+        }
+      },
+      "avg_latency_ms": 1663.36
+    },
+    {
+      "name": "Pure_Hybrid_base_99",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.561,
+        "BLEU-4": 0.1695,
+        "METEOR": 0.3716,
+        "ROUGE-L": 0.428,
+        "CIDEr": 0.6863,
+        "BERTScore_F1": 0.8551
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.2121,
+        "CHAIR_i": 0.1437,
+        "attribute_hallucination_rate": 0.202,
+        "relation_hallucination_rate": 0.4242,
+        "total_mentioned_objects": 167,
+        "hallucinated_objects_count": 24
+      },
+      "uncertainty": {
+        "ece": {
+          "ECE": 0.2104,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1]",
+              "count": 56,
+              "avg_confidence": 0.0184,
+              "avg_quality": 0.2321
+            },
+            {
+              "bin": "[0.1, 0.2]",
+              "count": 13,
+              "avg_confidence": 0.1543,
+              "avg_quality": 0.1538
+            },
+            {
+              "bin": "[0.2, 0.3]",
+              "count": 7,
+              "avg_confidence": 0.2599,
+              "avg_quality": 0.1429
+            },
+            {
+              "bin": "[0.3, 0.4]",
+              "count": 5,
+              "avg_confidence": 0.3396,
+              "avg_quality": 0.2
+            },
+            {
+              "bin": "[0.4, 0.5]",
+              "count": 2,
+              "avg_confidence": 0.4671,
+              "avg_quality": 0.5
+            },
+            {
+              "bin": "[0.5, 0.6]",
+              "count": 5,
+              "avg_confidence": 0.5368,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.6, 0.7]",
+              "count": 7,
+              "avg_confidence": 0.663,
+              "avg_quality": 0.1429
+            },
+            {
+              "bin": "[0.7, 0.8]",
+              "count": 3,
+              "avg_confidence": 0.7106,
+              "avg_quality": 0.6667
+            },
+            {
+              "bin": "[0.8, 0.9]",
+              "count": 1,
+              "avg_confidence": 0.8195,
+              "avg_quality": 0.0
+            }
+          ]
+        },
+        "correlation_with_CIDEr": {
+          "pearson_r": -0.0938,
+          "pearson_p": 0.355537,
+          "spearman_rho": -0.1595,
+          "spearman_p": 0.114718
+        }
+      },
+      "avg_latency_ms": 454.56
+    },
+    {
+      "name": "Oracle_base_99",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.9827,
+        "BLEU-4": 0.9223,
+        "METEOR": 0.9098,
+        "ROUGE-L": 0.9244,
+        "CIDEr": 2.6477,
+        "BERTScore_F1": 0.977
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.0101,
+        "CHAIR_i": 0.0064,
+        "attribute_hallucination_rate": 0.0101,
+        "relation_hallucination_rate": 0.0,
+        "total_mentioned_objects": 156,
+        "hallucinated_objects_count": 1
+      },
+      "uncertainty": {
+        "ece": {
+          "ECE": 0.7794,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1]",
+              "count": 50,
+              "avg_confidence": 0.0235,
+              "avg_quality": 0.98
+            },
+            {
+              "bin": "[0.1, 0.2]",
+              "count": 9,
+              "avg_confidence": 0.1382,
+              "avg_quality": 1.0
+            },
+            {
+              "bin": "[0.2, 0.3]",
+              "count": 10,
+              "avg_confidence": 0.2568,
+              "avg_quality": 1.0
+            },
+            {
+              "bin": "[0.3, 0.4]",
+              "count": 5,
+              "avg_confidence": 0.34,
+              "avg_quality": 1.0
+            },
+            {
+              "bin": "[0.4, 0.5]",
+              "count": 10,
+              "avg_confidence": 0.4584,
+              "avg_quality": 1.0
+            },
+            {
+              "bin": "[0.5, 0.6]",
+              "count": 5,
+              "avg_confidence": 0.5527,
+              "avg_quality": 1.0
+            },
+            {
+              "bin": "[0.6, 0.7]",
+              "count": 7,
+              "avg_confidence": 0.6561,
+              "avg_quality": 1.0
+            },
+            {
+              "bin": "[0.7, 0.8]",
+              "count": 3,
+              "avg_confidence": 0.7367,
+              "avg_quality": 1.0
+            }
+          ]
+        },
+        "correlation_with_CIDEr": {
+          "pearson_r": 0.201,
+          "pearson_p": 0.046028,
+          "spearman_rho": 0.2391,
+          "spearman_p": 0.017138
+        }
+      },
+      "avg_latency_ms": 442.4
+    },
+    {
+      "name": "Pure_Hybrid_base_val100",
+      "caption_metrics": {
+        "images_evaluated": 100,
+        "BLEU-1": 0.5711,
+        "BLEU-4": 0.1275,
+        "METEOR": 0.3378,
+        "ROUGE-L": 0.4167,
+        "CIDEr": 0.633,
+        "BERTScore_F1": 0.8532
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 100,
+        "CHAIR_s": 0.24,
+        "CHAIR_i": 0.186,
+        "attribute_hallucination_rate": 0.16,
+        "relation_hallucination_rate": 0.35,
+        "total_mentioned_objects": 172,
+        "hallucinated_objects_count": 32
+      },
+      "uncertainty": {
+        "ece": {
+          "ECE": 0.1981,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1]",
+              "count": 52,
+              "avg_confidence": 0.0285,
+              "avg_quality": 0.2115
+            },
+            {
+              "bin": "[0.1, 0.2]",
+              "count": 14,
+              "avg_confidence": 0.1418,
+              "avg_quality": 0.2143
+            },
+            {
+              "bin": "[0.2, 0.3]",
+              "count": 4,
+              "avg_confidence": 0.2557,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.3, 0.4]",
+              "count": 12,
+              "avg_confidence": 0.3439,
+              "avg_quality": 0.1667
+            },
+            {
+              "bin": "[0.4, 0.5]",
+              "count": 7,
+              "avg_confidence": 0.4516,
+              "avg_quality": 0.1429
+            },
+            {
+              "bin": "[0.5, 0.6]",
+              "count": 3,
+              "avg_confidence": 0.5524,
+              "avg_quality": 0.3333
+            },
+            {
+              "bin": "[0.6, 0.7]",
+              "count": 7,
+              "avg_confidence": 0.653,
+              "avg_quality": 0.2857
+            },
+            {
+              "bin": "[0.7, 0.8]",
+              "count": 1,
+              "avg_confidence": 0.7395,
+              "avg_quality": 0.0
+            }
+          ]
+        },
+        "correlation_with_CIDEr": {
+          "pearson_r": 0.059,
+          "pearson_p": 0.559839,
+          "spearman_rho": 0.0515,
+          "spearman_p": 0.611185
+        }
+      },
+      "avg_latency_ms": 446.87
+    },
+    {
+      "name": "Pure_Hybrid_base_1000",
+      "caption_metrics": {
+        "images_evaluated": 1000,
+        "BLEU-1": 0.5473,
+        "BLEU-4": 0.131,
+        "METEOR": 0.3311,
+        "ROUGE-L": 0.4015,
+        "CIDEr": 0.5541,
+        "BERTScore_F1": 0.851
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 1000,
+        "CHAIR_s": 0.199,
+        "CHAIR_i": 0.1393,
+        "attribute_hallucination_rate": 0.232,
+        "relation_hallucination_rate": 0.411,
+        "total_mentioned_objects": 1687,
+        "hallucinated_objects_count": 235
+      },
+      "uncertainty": {
+        "ece": {
+          "ECE": 0.2075,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1]",
+              "count": 525,
+              "avg_confidence": 0.0203,
+              "avg_quality": 0.1733
+            },
+            {
+              "bin": "[0.1, 0.2]",
+              "count": 101,
+              "avg_confidence": 0.1433,
+              "avg_quality": 0.1089
+            },
+            {
+              "bin": "[0.2, 0.3]",
+              "count": 84,
+              "avg_confidence": 0.2509,
+              "avg_quality": 0.131
+            },
+            {
+              "bin": "[0.3, 0.4]",
+              "count": 77,
+              "avg_confidence": 0.3393,
+              "avg_quality": 0.0909
+            },
+            {
+              "bin": "[0.4, 0.5]",
+              "count": 36,
+              "avg_confidence": 0.4538,
+              "avg_quality": 0.1944
+            },
+            {
+              "bin": "[0.5, 0.6]",
+              "count": 51,
+              "avg_confidence": 0.5468,
+              "avg_quality": 0.0784
+            },
+            {
+              "bin": "[0.6, 0.7]",
+              "count": 69,
+              "avg_confidence": 0.653,
+              "avg_quality": 0.2174
+            },
+            {
+              "bin": "[0.7, 0.8]",
+              "count": 51,
+              "avg_confidence": 0.7324,
+              "avg_quality": 0.2157
+            },
+            {
+              "bin": "[0.8, 0.9]",
+              "count": 6,
+              "avg_confidence": 0.8189,
+              "avg_quality": 0.0
+            }
+          ]
+        },
+        "correlation_with_CIDEr": {
+          "pearson_r": -0.0103,
+          "pearson_p": 0.745834,
+          "spearman_rho": -0.0514,
+          "spearman_p": 0.104369
+        }
+      },
+      "avg_latency_ms": 415.62
+    }
+  ],
+  "statistical_comparisons_CIDEr": [
+    {
+      "comparison": "Hybrid_RAG_v2_99 vs BLIP_Baseline_99",
+      "n": 99,
+      "mean_a": 1.42,
+      "mean_b": 1.4186,
+      "mean_diff": -0.0014,
+      "shapiro_wilk_p": 0.0,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 396.0,
+      "p_value": 0.352489,
+      "corrected_alpha": 0.002381,
+      "significant": false,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.0934,
+      "rank_biserial_r": 0.1628,
+      "ci_95": [
+        -0.0965,
+        0.0937
+      ],
+      "post_hoc_power": 0.0024
+    },
+    {
+      "comparison": "Pure_Hybrid_small_99 vs BLIP_Baseline_99",
+      "n": 99,
+      "mean_a": 1.42,
+      "mean_b": 0.6111,
+      "mean_diff": -0.8089,
+      "shapiro_wilk_p": 0.000539,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 626.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.002381,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.6486,
+      "rank_biserial_r": 0.7471,
+      "ci_95": [
+        -1.0368,
+        -0.5811
+      ],
+      "post_hoc_power": 0.9999
+    },
+    {
+      "comparison": "Pure_Hybrid_base_99 vs BLIP_Baseline_99",
+      "n": 99,
+      "mean_a": 1.42,
+      "mean_b": 0.6863,
+      "mean_diff": -0.7337,
+      "shapiro_wilk_p": 7.4e-05,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 688.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.002381,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.6269,
+      "rank_biserial_r": 0.722,
+      "ci_95": [
+        -0.9564,
+        -0.511
+      ],
+      "post_hoc_power": 0.9996
+    },
+    {
+      "comparison": "Oracle_base_99 vs BLIP_Baseline_99",
+      "n": 99,
+      "mean_a": 1.42,
+      "mean_b": 2.6477,
+      "mean_diff": 1.2277,
+      "shapiro_wilk_p": 0.005522,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 265.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.002381,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.7694,
+      "rank_biserial_r": 0.8907,
+      "ci_95": [
+        1.0181,
+        1.4374
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Hybrid_base_1000 vs BLIP_Baseline_99",
+      "n": 99,
+      "mean_a": 1.42,
+      "mean_b": 0.6433,
+      "mean_diff": -0.7767,
+      "shapiro_wilk_p": 0.000125,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 611.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.002381,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.6539,
+      "rank_biserial_r": 0.7531,
+      "ci_95": [
+        -0.9989,
+        -0.5544
+      ],
+      "post_hoc_power": 0.9999
+    },
+    {
+      "comparison": "Pure_Hybrid_small_99 vs Hybrid_RAG_v2_99",
+      "n": 99,
+      "mean_a": 1.4186,
+      "mean_b": 0.6111,
+      "mean_diff": -0.8075,
+      "shapiro_wilk_p": 1e-05,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 401.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.002381,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.7144,
+      "rank_biserial_r": 0.8313,
+      "ci_95": [
+        -1.021,
+        -0.5941
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Hybrid_base_99 vs Hybrid_RAG_v2_99",
+      "n": 99,
+      "mean_a": 1.4186,
+      "mean_b": 0.6863,
+      "mean_diff": -0.7323,
+      "shapiro_wilk_p": 6e-06,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 496.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.002381,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.6801,
+      "rank_biserial_r": 0.7913,
+      "ci_95": [
+        -0.9437,
+        -0.5209
+      ],
+      "post_hoc_power": 0.9999
+    },
+    {
+      "comparison": "Oracle_base_99 vs Hybrid_RAG_v2_99",
+      "n": 99,
+      "mean_a": 1.4186,
+      "mean_b": 2.6477,
+      "mean_diff": 1.2291,
+      "shapiro_wilk_p": 0.013564,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 212.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.002381,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.7828,
+      "rank_biserial_r": 0.9108,
+      "ci_95": [
+        1.0316,
+        1.4267
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Hybrid_base_1000 vs Hybrid_RAG_v2_99",
+      "n": 99,
+      "mean_a": 1.4186,
+      "mean_b": 0.6433,
+      "mean_diff": -0.7753,
+      "shapiro_wilk_p": 1.3e-05,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 480.0,
+      "p_value": 0.0,
+      "corrected_alpha": 0.002381,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.6998,
+      "rank_biserial_r": 0.8061,
+      "ci_95": [
+        -0.9863,
+        -0.5642
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Hybrid_base_99 vs Pure_Hybrid_small_99",
+      "n": 99,
+      "mean_a": 0.6111,
+      "mean_b": 0.6863,
+      "mean_diff": 0.0752,
+      "shapiro_wilk_p": 0.0,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 1021.0,
+      "p_value": 0.194886,
+      "corrected_alpha": 0.002381,
+      "significant": false,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.1303,
+      "rank_biserial_r": 0.1783,
+      "ci_95": [
+        -0.0057,
+        0.1562
+      ],
+      "post_hoc_power": 0.108
+    },
+    {
+      "comparison": "Oracle_base_99 vs Pure_Hybrid_small_99",
+      "n": 99,
+      "mean_a": 0.6111,
+      "mean_b": 2.6477,
+      "mean_diff": 2.0367,
+      "shapiro_wilk_p": 0.335537,
+      "normal_distribution": true,
+      "test_used": "Paired Student's t-test",
+      "statistic": 21.8203,
+      "p_value": 0.0,
+      "corrected_alpha": 0.002381,
+      "significant": true,
+      "effect_size_name": "Cohen's d",
+      "effect_size": 2.193,
+      "hedges_g": 2.1762,
+      "ci_95": [
+        1.8514,
+        2.2219
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Hybrid_base_1000 vs Pure_Hybrid_small_99",
+      "n": 99,
+      "mean_a": 0.6111,
+      "mean_b": 0.6433,
+      "mean_diff": 0.0323,
+      "shapiro_wilk_p": 2e-06,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 2361.0,
+      "p_value": 0.690709,
+      "corrected_alpha": 0.002381,
+      "significant": false,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.04,
+      "rank_biserial_r": 0.0461,
+      "ci_95": [
+        -0.0521,
+        0.1166
+      ],
+      "post_hoc_power": 0.0109
+    },
+    {
+      "comparison": "Oracle_base_99 vs Pure_Hybrid_base_99",
+      "n": 99,
+      "mean_a": 0.6863,
+      "mean_b": 2.6477,
+      "mean_diff": 1.9614,
+      "shapiro_wilk_p": 0.740284,
+      "normal_distribution": true,
+      "test_used": "Paired Student's t-test",
+      "statistic": 22.2852,
+      "p_value": 0.0,
+      "corrected_alpha": 0.002381,
+      "significant": true,
+      "effect_size_name": "Cohen's d",
+      "effect_size": 2.2397,
+      "hedges_g": 2.2226,
+      "ci_95": [
+        1.7867,
+        2.1361
+      ],
+      "post_hoc_power": 1.0
+    },
+    {
+      "comparison": "Pure_Hybrid_base_1000 vs Pure_Hybrid_base_99",
+      "n": 99,
+      "mean_a": 0.6863,
+      "mean_b": 0.6433,
+      "mean_diff": -0.043,
+      "shapiro_wilk_p": 0.011167,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 1307.0,
+      "p_value": 7.4e-05,
+      "corrected_alpha": 0.002381,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.3983,
+      "rank_biserial_r": 0.4611,
+      "ci_95": [
+        -0.0651,
+        -0.0209
+      ],
+      "post_hoc_power": 0.7667
+    },
+    {
+      "comparison": "Pure_Hybrid_base_1000 vs Oracle_base_99",
+      "n": 99,
+      "mean_a": 2.6477,
+      "mean_b": 0.6433,
+      "mean_diff": -2.0044,
+      "shapiro_wilk_p": 0.468537,
+      "normal_distribution": true,
+      "test_used": "Paired Student's t-test",
+      "statistic": -22.8559,
+      "p_value": 0.0,
+      "corrected_alpha": 0.002381,
+      "significant": true,
+      "effect_size_name": "Cohen's d",
+      "effect_size": -2.2971,
+      "hedges_g": -2.2795,
+      "ci_95": [
+        -2.1784,
+        -1.8304
+      ],
+      "post_hoc_power": 1.0
+    }
+  ]
+}

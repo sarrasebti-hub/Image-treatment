@@ -1,0 +1,204 @@
+{
+  "systems": [
+    {
+      "name": "Pure_Hybrid_unfiltered",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.4886,
+        "BLEU-4": 0.0988,
+        "METEOR": 0.3428,
+        "ROUGE-L": 0.3872,
+        "CIDEr": 0.4824
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.2828,
+        "CHAIR_i": 0.1977,
+        "attribute_hallucination_rate": 0.3434,
+        "relation_hallucination_rate": 0.4545,
+        "total_mentioned_objects": 177,
+        "hallucinated_objects_count": 35
+      },
+      "uncertainty": {
+        "ece": {
+          "ECE": 0.297,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1]",
+              "count": 42,
+              "avg_confidence": 0.0175,
+              "avg_quality": 0.119
+            },
+            {
+              "bin": "[0.1, 0.2]",
+              "count": 4,
+              "avg_confidence": 0.1428,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.2, 0.3]",
+              "count": 8,
+              "avg_confidence": 0.2486,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.3, 0.4]",
+              "count": 3,
+              "avg_confidence": 0.338,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.4, 0.5]",
+              "count": 4,
+              "avg_confidence": 0.4597,
+              "avg_quality": 0.25
+            },
+            {
+              "bin": "[0.5, 0.6]",
+              "count": 6,
+              "avg_confidence": 0.5473,
+              "avg_quality": 0.0
+            },
+            {
+              "bin": "[0.6, 0.7]",
+              "count": 5,
+              "avg_confidence": 0.6647,
+              "avg_quality": 0.4
+            },
+            {
+              "bin": "[0.7, 0.8]",
+              "count": 17,
+              "avg_confidence": 0.7524,
+              "avg_quality": 0.1765
+            },
+            {
+              "bin": "[0.8, 0.9]",
+              "count": 10,
+              "avg_confidence": 0.8323,
+              "avg_quality": 0.2
+            }
+          ]
+        },
+        "correlation_with_CIDEr": {
+          "pearson_r": 0.0005,
+          "pearson_p": 0.996301,
+          "spearman_rho": -0.0964,
+          "spearman_p": 0.342556
+        }
+      },
+      "avg_latency_ms": 2372.33
+    },
+    {
+      "name": "Pure_Hybrid_grounded",
+      "caption_metrics": {
+        "images_evaluated": 99,
+        "BLEU-1": 0.5287,
+        "BLEU-4": 0.1327,
+        "METEOR": 0.3616,
+        "ROUGE-L": 0.4207,
+        "CIDEr": 0.6111
+      },
+      "hallucination_metrics": {
+        "images_evaluated": 99,
+        "CHAIR_s": 0.1818,
+        "CHAIR_i": 0.1411,
+        "attribute_hallucination_rate": 0.2626,
+        "relation_hallucination_rate": 0.404,
+        "total_mentioned_objects": 163,
+        "hallucinated_objects_count": 23
+      },
+      "uncertainty": {
+        "ece": {
+          "ECE": 0.2876,
+          "bins": [
+            {
+              "bin": "[0.0, 0.1]",
+              "count": 40,
+              "avg_confidence": 0.013,
+              "avg_quality": 0.15
+            },
+            {
+              "bin": "[0.1, 0.2]",
+              "count": 7,
+              "avg_confidence": 0.1493,
+              "avg_quality": 0.4286
+            },
+            {
+              "bin": "[0.2, 0.3]",
+              "count": 5,
+              "avg_confidence": 0.2497,
+              "avg_quality": 0.2
+            },
+            {
+              "bin": "[0.3, 0.4]",
+              "count": 7,
+              "avg_confidence": 0.3411,
+              "avg_quality": 0.1429
+            },
+            {
+              "bin": "[0.4, 0.5]",
+              "count": 6,
+              "avg_confidence": 0.4537,
+              "avg_quality": 0.1667
+            },
+            {
+              "bin": "[0.5, 0.6]",
+              "count": 6,
+              "avg_confidence": 0.5444,
+              "avg_quality": 0.1667
+            },
+            {
+              "bin": "[0.6, 0.7]",
+              "count": 9,
+              "avg_confidence": 0.6482,
+              "avg_quality": 0.1111
+            },
+            {
+              "bin": "[0.7, 0.8]",
+              "count": 15,
+              "avg_confidence": 0.7524,
+              "avg_quality": 0.2667
+            },
+            {
+              "bin": "[0.8, 0.9]",
+              "count": 4,
+              "avg_confidence": 0.824,
+              "avg_quality": 0.0
+            }
+          ]
+        },
+        "correlation_with_CIDEr": {
+          "pearson_r": 0.144,
+          "pearson_p": 0.15512,
+          "spearman_rho": 0.1656,
+          "spearman_p": 0.10142
+        }
+      },
+      "avg_latency_ms": 1663.36
+    }
+  ],
+  "statistical_comparisons_CIDEr": [
+    {
+      "comparison": "Pure_Hybrid_grounded vs Pure_Hybrid_unfiltered",
+      "n": 99,
+      "mean_a": 0.4824,
+      "mean_b": 0.6111,
+      "mean_diff": 0.1287,
+      "shapiro_wilk_p": 2e-06,
+      "normal_distribution": false,
+      "test_used": "Wilcoxon signed-rank test",
+      "statistic": 927.0,
+      "p_value": 0.005519,
+      "corrected_alpha": 0.05,
+      "significant": true,
+      "effect_size_name": "Rosenthal's r",
+      "effect_size": 0.2789,
+      "rank_biserial_r": 0.3664,
+      "ci_95": [
+        0.0299,
+        0.2275
+      ],
+      "post_hoc_power": 0.7253
+    }
+  ]
+}

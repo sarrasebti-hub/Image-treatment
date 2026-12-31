@@ -1,0 +1,3 @@
+name,images_evaluated,BLEU-1,BLEU-4,METEOR,ROUGE-L,CIDEr,SPICE,BERTScore_F1,CHAIR_s,CHAIR_i,attribute_hallucination_rate,relation_hallucination_rate,avg_latency_ms
+Pure_Hybrid_unfiltered,99,0.4886,0.0988,0.3428,0.3872,0.4824,,,0.2828,0.1977,0.3434,0.4545,2372.33
+Pure_Hybrid_grounded,99,0.5287,0.1327,0.3616,0.4207,0.6111,,,0.1818,0.1411,0.2626,0.404,1663.36

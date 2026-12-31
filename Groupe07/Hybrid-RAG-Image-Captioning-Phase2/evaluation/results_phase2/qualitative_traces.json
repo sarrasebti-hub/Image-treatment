@@ -1,0 +1,433 @@
+{
+  "success_examples": [
+    {
+      "image_id": 885,
+      "image_name": "000000000885.jpg",
+      "detected_objects": [
+        "person",
+        "tennis racket"
+      ],
+      "retrieved_image_ids": [
+        6749,
+        12795,
+        49893,
+        2575,
+        481920
+      ],
+      "generated_caption": "A young man playing a tennis ball to the other team.",
+      "references": [
+        "a male tennis player in white shorts is playing tennis",
+        "This woman has just returned a volley in tennis",
+        "A man holding a tennis racket playing tennis.",
+        "The man balances on one leg after serving a tennis ball.",
+        "Someone playing in a tennis tournament with a crowd looking on."
+      ],
+      "confidence": 0.0128,
+      "CIDEr": 3.4987,
+      "ROUGE-L": 0.9444,
+      "hallucinated_objects": []
+    },
+    {
+      "image_id": 205324,
+      "image_name": "000000205324.jpg",
+      "detected_objects": [
+        "person",
+        "frisbee"
+      ],
+      "retrieved_image_ids": [
+        353036,
+        55317,
+        16879,
+        8095,
+        97825
+      ],
+      "generated_caption": "A person is attempting to catch a Frisbee.",
+      "references": [
+        "the boy has on black sneakers and his trying to grab the frisbee",
+        "A pair of men playing frisbee with each other on a field.",
+        "The men are playing a game of Frisbee on the field.",
+        "A couple of men standing on top of a grass covered field.",
+        "A group of young men chasing a frisbee."
+      ],
+      "confidence": 0.6686,
+      "CIDEr": 0.6359,
+      "ROUGE-L": 0.4472,
+      "hallucinated_objects": []
+    },
+    {
+      "image_id": 47585,
+      "image_name": "000000047585.jpg",
+      "detected_objects": [
+        "person",
+        "tie",
+        "umbrella"
+      ],
+      "retrieved_image_ids": [
+        392684,
+        203024,
+        512902,
+        446868,
+        148955
+      ],
+      "generated_caption": "A man in a suit and black shirt stands in the rain with a black umbrella.",
+      "references": [
+        "A man holds an umbrella for a new bride",
+        "A bride and a man wearing a suit holding an umbrella for the bride.",
+        "A man holds the umbrella over the bride",
+        "this is a photo of a man and wife on there wedding day",
+        "A man holding an umbrella under a fat bride."
+      ],
+      "confidence": 0.0012,
+      "CIDEr": 0.6144,
+      "ROUGE-L": 0.4698,
+      "hallucinated_objects": []
+    },
+    {
+      "image_id": 520301,
+      "image_name": "000000520301.jpg",
+      "detected_objects": [
+        "dog"
+      ],
+      "retrieved_image_ids": [
+        31838,
+        90827,
+        392964,
+        395402,
+        290452
+      ],
+      "generated_caption": "A dog looking through a arear view mirror.",
+      "references": [
+        "A brown dog hanging it's head out of a car window.",
+        "A brown dog is looking outside of the car window.",
+        "A brown medium sized dog stares out of a window.",
+        "An open-mouthed, leashed dog has its head outside of an unlocked car door window as a blurry park-like vista rushes by.",
+        "A dog looking out the window of a car."
+      ],
+      "confidence": 0.0003,
+      "CIDEr": 0.5529,
+      "ROUGE-L": 0.4167,
+      "hallucinated_objects": []
+    },
+    {
+      "image_id": 510095,
+      "image_name": "000000510095.jpg",
+      "detected_objects": [
+        "person",
+        "baseball bat"
+      ],
+      "retrieved_image_ids": [
+        127189,
+        93771,
+        347908,
+        126688,
+        134100
+      ],
+      "generated_caption": "A man is holding a baseball bat in his hand.",
+      "references": [
+        "A man is holding a baseball bat.",
+        "A man is holding a bat in a field.",
+        "A man leans back, preparing to swing a bat.",
+        "A man in a field of wild flowers holding an orange bat",
+        "A man in casual wear holding a baseball type bat."
+      ],
+      "confidence": 0.6181,
+      "CIDEr": 0.4799,
+      "ROUGE-L": 0.5648,
+      "hallucinated_objects": []
+    }
+  ],
+  "failure_examples": [
+    {
+      "image_id": 4395,
+      "image_name": "000000004395.jpg",
+      "detected_objects": [
+        "tie",
+        "person"
+      ],
+      "retrieved_image_ids": [
+        554630,
+        154835,
+        215561,
+        417481,
+        203024
+      ],
+      "generated_caption": "There is a man wearing a tie in a living area.",
+      "references": [
+        "A man in a shirt and tie motioning with his hand.",
+        "A young man wearing a white shirt and tie.",
+        "Man in a dress shirt and tie looks in front of him.",
+        "A man in a suit poses for the camera.",
+        "A man in a suit and tie holding up a hand."
+      ],
+      "confidence": 0.0006,
+      "CIDEr": 0.0,
+      "ROUGE-L": 0.2125,
+      "hallucinated_objects": []
+    },
+    {
+      "image_id": 12062,
+      "image_name": "000000012062.jpg",
+      "detected_objects": [
+        "sheep"
+      ],
+      "retrieved_image_ids": [
+        29712,
+        455960,
+        188831,
+        501346,
+        491453
+      ],
+      "generated_caption": "A herd of sheep grazing on a lush green field.",
+      "references": [
+        "A large white sheep standing next to other sheep.",
+        "A sheep in a cage looking at sheep fur.",
+        "A lamb standing up in a couch full of wool.",
+        "A sheep inspects a big pile of shaved sheep wool.",
+        "A freshly shorn sheep standing near a pile of wool."
+      ],
+      "confidence": 0.0,
+      "CIDEr": 0.0,
+      "ROUGE-L": 0.2699,
+      "hallucinated_objects": []
+    },
+    {
+      "image_id": 17029,
+      "image_name": "000000017029.jpg",
+      "detected_objects": [
+        "dog",
+        "frisbee",
+        "car"
+      ],
+      "retrieved_image_ids": [
+        455506,
+        286932,
+        305690,
+        407809,
+        27617
+      ],
+      "generated_caption": "A dog is running with a Frisbee in its mouth.",
+      "references": [
+        "a dog jumping to catch a frisbee in a yard",
+        "A dog jumping to catch a red frisbee in a garden",
+        "The dog is catching the Frisbee in mid air in the yard.",
+        "A dog catches a frisbee outside in the grass.",
+        "A dog leaping to catch a red frisbee."
+      ],
+      "confidence": 0.0,
+      "CIDEr": 0.0,
+      "ROUGE-L": 0.2037,
+      "hallucinated_objects": []
+    },
+    {
+      "image_id": 19432,
+      "image_name": "000000019432.jpg",
+      "detected_objects": [
+        "person",
+        "sports ball",
+        "tennis racket",
+        "chair"
+      ],
+      "retrieved_image_ids": [
+        75234,
+        251395,
+        325885,
+        245002,
+        185925
+      ],
+      "generated_caption": "A man swings a tennis racket at the tennis ball.",
+      "references": [
+        "a man playing tennis going for a low ball",
+        "A tennis player with a racket hitting the ball",
+        "He's almost got this tennis ball at the end of his racket.",
+        "A man with a racquet standing on a tennis court.",
+        "A man playing tennis on a blue tennis court"
+      ],
+      "confidence": 0.0945,
+      "CIDEr": 0.0,
+      "ROUGE-L": 0.2588,
+      "hallucinated_objects": []
+    },
+    {
+      "image_id": 21839,
+      "image_name": "000000021839.jpg",
+      "detected_objects": [
+        "person",
+        "traffic light",
+        "car"
+      ],
+      "retrieved_image_ids": [
+        28675,
+        253416,
+        345786,
+        113333,
+        304044
+      ],
+      "generated_caption": "A car and a school bus are stopped at an intersection.",
+      "references": [
+        "a person walking across the street with a traffic light above",
+        "A person that is walking on the street.",
+        "The pedestrian crosses the lit city street at nightitme.",
+        "A person crossing a street next to a crosswalk.",
+        "A person crosses a street under a streetlight at dusk."
+      ],
+      "confidence": 0.1955,
+      "CIDEr": 0.0,
+      "ROUGE-L": 0.1753,
+      "hallucinated_objects": [
+        "bus"
+      ]
+    }
+  ],
+  "hallucination_examples": [
+    {
+      "image_id": 21839,
+      "image_name": "000000021839.jpg",
+      "detected_objects": [
+        "person",
+        "traffic light",
+        "car"
+      ],
+      "retrieved_image_ids": [
+        28675,
+        253416,
+        345786,
+        113333,
+        304044
+      ],
+      "generated_caption": "A car and a school bus are stopped at an intersection.",
+      "references": [
+        "a person walking across the street with a traffic light above",
+        "A person that is walking on the street.",
+        "The pedestrian crosses the lit city street at nightitme.",
+        "A person crossing a street next to a crosswalk.",
+        "A person crosses a street under a streetlight at dusk."
+      ],
+      "confidence": 0.1955,
+      "CIDEr": 0.0,
+      "ROUGE-L": 0.1753,
+      "hallucinated_objects": [
+        "bus"
+      ]
+    },
+    {
+      "image_id": 86582,
+      "image_name": "000000086582.jpg",
+      "detected_objects": [
+        "mouse",
+        "potted plant",
+        "laptop",
+        "person"
+      ],
+      "retrieved_image_ids": [
+        89248,
+        69015,
+        464263,
+        578861,
+        572495
+      ],
+      "generated_caption": "A woman is talking on the phone in front of a laptop.",
+      "references": [
+        "A cloth bag is on the keyboard of a laptop.",
+        "A laptop computer sitting on top of a desk.",
+        "A person watering plants with a computer in the foreground.",
+        "A knit item sitting on a laptop on a desk.",
+        "Something knitted is lying on top of a laptop."
+      ],
+      "confidence": 0.3054,
+      "CIDEr": 0.0,
+      "ROUGE-L": 0.1221,
+      "hallucinated_objects": [
+        "cell phone"
+      ]
+    },
+    {
+      "image_id": 111086,
+      "image_name": "000000111086.jpg",
+      "detected_objects": [
+        "car"
+      ],
+      "retrieved_image_ids": [
+        555763,
+        448871,
+        280024,
+        401299,
+        511146
+      ],
+      "generated_caption": "A man on a motorbike rides in front of a large parade of traffic.",
+      "references": [
+        "Two rows of cars parked next to a boat.",
+        "Several cars lined up to be loaded onto a boat.",
+        "A row of cars parked next to a large boat",
+        "A street filled with lots of cars next to a boat.",
+        "A line of cars that are next to a large boat."
+      ],
+      "confidence": 0.3921,
+      "CIDEr": 0.0,
+      "ROUGE-L": 0.2179,
+      "hallucinated_objects": [
+        "motorcycle"
+      ]
+    },
+    {
+      "image_id": 117908,
+      "image_name": "000000117908.jpg",
+      "detected_objects": [
+        "person",
+        "cat",
+        "bottle",
+        "refrigerator"
+      ],
+      "retrieved_image_ids": [
+        329602,
+        397645,
+        297979,
+        391539,
+        357837
+      ],
+      "generated_caption": "A cat is laying in the sink of a bathroom.",
+      "references": [
+        "A man looking in the refrigerator with a cat also looking inside",
+        "a man and a cat looking inside a fridge",
+        "The person is looking in the refrigerator while the cat looks on.",
+        "There is a cat looking in a refrigerator with it's human.",
+        "A cat standing next to an open refrigerator door."
+      ],
+      "confidence": 0.002,
+      "CIDEr": 0.0,
+      "ROUGE-L": 0.0,
+      "hallucinated_objects": [
+        "sink"
+      ]
+    },
+    {
+      "image_id": 136600,
+      "image_name": "000000136600.jpg",
+      "detected_objects": [
+        "laptop",
+        "cup",
+        "bottle"
+      ],
+      "retrieved_image_ids": [
+        457660,
+        254745,
+        572495,
+        267870,
+        460862
+      ],
+      "generated_caption": "A group of people sitting at a table with laptop computers.",
+      "references": [
+        "A lap top sits on a small desk with jars and candles around it",
+        "A laptop computer sitting on top of a wooden desk.",
+        "Three jars are on a desk above a laptop.",
+        "A desk with a laptop and jars and candles.",
+        "A laptop computer is surrounded by jars and candles."
+      ],
+      "confidence": 0.4735,
+      "CIDEr": 0.0,
+      "ROUGE-L": 0.2328,
+      "hallucinated_objects": [
+        "person"
+      ]
+    }
+  ]
+}
